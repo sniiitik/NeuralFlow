@@ -1,0 +1,101 @@
+(node:33621) DeprecationWarning: Calling client.query() when the client is already executing a query is deprecated and will be removed in pg@9.0. Use async/await or an external async flow control mechanism instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+prisma:error 
+Invalid `getPrisma().inferenceRequest.groupBy()` invocation in
+/Users/snitik/Developer/NeuralFlow/src/lib/deployments.ts:34:53
+
+  31 async function observedForDeployments(ids: string[]) {
+  32   const output = new Map<string, Observed>();
+  33   if (ids.length === 0) return output;
+→ 34   const groups = await getPrisma().inferenceRequest.groupBy(
+The column `InferenceRequest.gatewayMs` does not exist in the current database.
+PrismaClientKnownRequestError: 
+Invalid `getPrisma().inferenceRequest.groupBy()` invocation in
+/Users/snitik/Developer/NeuralFlow/src/lib/deployments.ts:34:53
+
+  31 async function observedForDeployments(ids: string[]) {
+  32   const output = new Map<string, Observed>();
+  33   if (ids.length === 0) return output;
+→ 34   const groups = await getPrisma().inferenceRequest.groupBy(
+The column `InferenceRequest.gatewayMs` does not exist in the current database.
+    at vn.handleRequestError (/Users/snitik/Developer/NeuralFlow/node_modules/@prisma/client/src/runtime/RequestHandler.ts:238:13)
+    at vn.handleAndLogRequestError (/Users/snitik/Developer/NeuralFlow/node_modules/@prisma/client/src/runtime/RequestHandler.ts:184:12)
+    at vn.request (/Users/snitik/Developer/NeuralFlow/node_modules/@prisma/client/src/runtime/RequestHandler.ts:153:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async a (/Users/snitik/Developer/NeuralFlow/node_modules/@prisma/client/src/runtime/getPrismaClient.ts:1014:24)
+    at async observedForDeployments (/Users/snitik/Developer/NeuralFlow/src/lib/deployments.ts:34:18)
+    at async getDeployment (/Users/snitik/Developer/NeuralFlow/src/lib/deployments.ts:72:20)
+    at async <anonymous> (/Users/snitik/Developer/NeuralFlow/eval/suite.mts:152:18) {
+  code: 'P2022',
+  meta: {
+    modelName: 'InferenceRequest',
+    driverAdapterError: DriverAdapterError: ColumnNotFound
+        at PrismaPgAdapter.onError (/Users/snitik/Developer/NeuralFlow/node_modules/@prisma/adapter-pg/dist/index.js:702:11)
+        at PrismaPgAdapter.performIO (/Users/snitik/Developer/NeuralFlow/node_modules/@prisma/adapter-pg/dist/index.js:697:12)
+        at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+        at async PrismaPgAdapter.queryRaw (/Users/snitik/Developer/NeuralFlow/node_modules/@prisma/adapter-pg/dist/index.js:631:30)
+        at async <anonymous> (/Users/snitik/Developer/NeuralFlow/node_modules/@prisma/client-engine-runtime/src/interpreter/query-interpreter.ts:200:28)
+        at async e.run (/Users/snitik/Developer/NeuralFlow/node_modules/@prisma/client-engine-runtime/src/interpreter/query-interpreter.ts:115:40)
+        at async e.execute (/Users/snitik/Developer/NeuralFlow/node_modules/@prisma/client/src/runtime/core/engines/client/LocalExecutor.ts:81:12)
+        at async yr.request (/Users/snitik/Developer/NeuralFlow/node_modules/@prisma/client/src/runtime/core/engines/client/ClientEngine.ts:510:22)
+        at async Object.singleLoader (/Users/snitik/Developer/NeuralFlow/node_modules/@prisma/client/src/runtime/RequestHandler.ts:113:26)
+        at async vn.request (/Users/snitik/Developer/NeuralFlow/node_modules/@prisma/client/src/runtime/RequestHandler.ts:150:14) {
+      cause: [Object]
+    }
+  },
+  clientVersion: '7.10.0'
+}
+prisma:error 
+Invalid `prisma.alertEvent.findMany()` invocation in
+/Users/snitik/Developer/NeuralFlow/eval/suite.mts:279:55
+
+  276 if (server) await new Promise<void>(resolve => { server!.close(() => resolve()); server!.closeIdleConnections(); });
+  277 if (prisma) {
+  278   await save('deployment-events.json', await prisma.deploymentEvent.findMany({ orderBy: { createdAt: 'asc' } }));
+→ 279   await save('alerts.json', await prisma.alertEvent.findMany(
+The table `public.AlertEvent` does not exist in the current database.
+/Users/snitik/Developer/NeuralFlow/node_modules/@prisma/client/src/runtime/RequestHandler.ts:238
+      throw new PrismaClientKnownRequestError(message, {
+            ^
+
+PrismaClientKnownRequestError: 
+Invalid `prisma.alertEvent.findMany()` invocation in
+/Users/snitik/Developer/NeuralFlow/eval/suite.mts:279:55
+
+  276 if (server) await new Promise<void>(resolve => { server!.close(() => resolve()); server!.closeIdleConnections(); });
+  277 if (prisma) {
+  278   await save('deployment-events.json', await prisma.deploymentEvent.findMany({ orderBy: { createdAt: 'asc' } }));
+→ 279   await save('alerts.json', await prisma.alertEvent.findMany(
+The table `public.AlertEvent` does not exist in the current database.
+    at vn.handleRequestError (/Users/snitik/Developer/NeuralFlow/node_modules/@prisma/client/src/runtime/RequestHandler.ts:238:13)
+    at vn.handleAndLogRequestError (/Users/snitik/Developer/NeuralFlow/node_modules/@prisma/client/src/runtime/RequestHandler.ts:184:12)
+    at vn.request (/Users/snitik/Developer/NeuralFlow/node_modules/@prisma/client/src/runtime/RequestHandler.ts:153:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async a (/Users/snitik/Developer/NeuralFlow/node_modules/@prisma/client/src/runtime/getPrismaClient.ts:1014:24)
+    at async <anonymous> (/Users/snitik/Developer/NeuralFlow/eval/suite.mts:279:31) {
+  code: 'P2021',
+  meta: {
+    modelName: 'AlertEvent',
+    driverAdapterError: DriverAdapterError: TableDoesNotExist
+        at PrismaPgAdapter.onError (/Users/snitik/Developer/NeuralFlow/node_modules/@prisma/adapter-pg/dist/index.js:702:11)
+        at PrismaPgAdapter.performIO (/Users/snitik/Developer/NeuralFlow/node_modules/@prisma/adapter-pg/dist/index.js:697:12)
+        at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+        at async PrismaPgAdapter.queryRaw (/Users/snitik/Developer/NeuralFlow/node_modules/@prisma/adapter-pg/dist/index.js:631:30)
+        at async <anonymous> (/Users/snitik/Developer/NeuralFlow/node_modules/@prisma/client-engine-runtime/src/interpreter/query-interpreter.ts:200:28)
+        at async e.run (/Users/snitik/Developer/NeuralFlow/node_modules/@prisma/client-engine-runtime/src/interpreter/query-interpreter.ts:115:40)
+        at async e.execute (/Users/snitik/Developer/NeuralFlow/node_modules/@prisma/client/src/runtime/core/engines/client/LocalExecutor.ts:81:12)
+        at async yr.request (/Users/snitik/Developer/NeuralFlow/node_modules/@prisma/client/src/runtime/core/engines/client/ClientEngine.ts:510:22)
+        at async Object.singleLoader (/Users/snitik/Developer/NeuralFlow/node_modules/@prisma/client/src/runtime/RequestHandler.ts:113:26)
+        at async vn.request (/Users/snitik/Developer/NeuralFlow/node_modules/@prisma/client/src/runtime/RequestHandler.ts:150:14) {
+      cause: {
+        originalCode: '42P01',
+        originalMessage: 'relation "public.AlertEvent" does not exist',
+        kind: 'TableDoesNotExist',
+        table: 'public.AlertEvent'
+      }
+    }
+  },
+  clientVersion: '7.10.0'
+}
+
+Node.js v22.23.2

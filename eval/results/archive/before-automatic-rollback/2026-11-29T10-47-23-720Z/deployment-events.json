@@ -1,0 +1,884 @@
+[
+  {
+    "id": "cmx1pt7sx000h12vm67libyw2",
+    "deploymentId": "cmx1pt7sv000g12vmeon6linx",
+    "action": "pending",
+    "details": {
+      "trafficPercent": 10,
+      "stableVersionId": "cmx1pt7qk000112vmzz2mqti1",
+      "candidateVersionId": "cmx1pt7r0000412vmmh8xx36y"
+    },
+    "createdAt": "2026-11-29T10:47:26.913Z"
+  },
+  {
+    "id": "cmx1pt7t7000j12vm0ct0zdez",
+    "deploymentId": "cmx1pt7sv000g12vmeon6linx",
+    "action": "preparing",
+    "details": {},
+    "createdAt": "2026-11-29T10:47:26.923Z"
+  },
+  {
+    "id": "cmx1pt7tm000l12vmf406i16d",
+    "deploymentId": "cmx1pt7sv000g12vmeon6linx",
+    "action": "starting",
+    "details": {},
+    "createdAt": "2026-11-29T10:47:26.938Z"
+  },
+  {
+    "id": "cmx1pt7u8000n12vm7uq1pagj",
+    "deploymentId": "cmx1pt7sv000g12vmeon6linx",
+    "action": "healthy",
+    "details": {},
+    "createdAt": "2026-11-29T10:47:26.960Z"
+  },
+  {
+    "id": "cmx1pt7ur000p12vmat57w66u",
+    "deploymentId": "cmx1pt7sv000g12vmeon6linx",
+    "action": "active",
+    "details": {
+      "stableVersionId": "cmx1pt7qk000112vmzz2mqti1",
+      "candidateVersionId": "cmx1pt7r0000412vmmh8xx36y"
+    },
+    "createdAt": "2026-11-29T10:47:26.979Z"
+  },
+  {
+    "id": "cmx1pt9k800sj12vmhx74roiv",
+    "deploymentId": "cmx1pt7sv000g12vmeon6linx",
+    "action": "rollback",
+    "details": {
+      "servingSlot": "blue",
+      "servingVersionId": "cmx1pt7qk000112vmzz2mqti1"
+    },
+    "createdAt": "2026-11-29T10:47:29.192Z"
+  },
+  {
+    "id": "cmx1pt9ki00sm12vmz3o1ll74",
+    "deploymentId": "cmx1pt9kh00sl12vmtp3lefiz",
+    "action": "pending",
+    "details": {
+      "trafficPercent": 10,
+      "stableVersionId": "cmx1pt7qk000112vmzz2mqti1",
+      "candidateVersionId": "cmx1pt7r8000712vmfpglofe8"
+    },
+    "createdAt": "2026-11-29T10:47:29.202Z"
+  },
+  {
+    "id": "cmx1pt9kl00so12vm6nubzo6n",
+    "deploymentId": "cmx1pt9kh00sl12vmtp3lefiz",
+    "action": "preparing",
+    "details": {},
+    "createdAt": "2026-11-29T10:47:29.205Z"
+  },
+  {
+    "id": "cmx1pt9kv00sq12vmes25fbwv",
+    "deploymentId": "cmx1pt9kh00sl12vmtp3lefiz",
+    "action": "starting",
+    "details": {},
+    "createdAt": "2026-11-29T10:47:29.215Z"
+  },
+  {
+    "id": "cmx1pt9le00ss12vmlbp02zjf",
+    "deploymentId": "cmx1pt9kh00sl12vmtp3lefiz",
+    "action": "healthy",
+    "details": {},
+    "createdAt": "2026-11-29T10:47:29.234Z"
+  },
+  {
+    "id": "cmx1pt9lx00su12vmffrne84y",
+    "deploymentId": "cmx1pt9kh00sl12vmtp3lefiz",
+    "action": "active",
+    "details": {
+      "stableVersionId": "cmx1pt7qk000112vmzz2mqti1",
+      "candidateVersionId": "cmx1pt7r8000712vmfpglofe8"
+    },
+    "createdAt": "2026-11-29T10:47:29.253Z"
+  },
+  {
+    "id": "cmx1ptyjp05s612vm8kam6q0e",
+    "deploymentId": "cmx1pt9kh00sl12vmtp3lefiz",
+    "action": "rollback",
+    "details": {
+      "servingSlot": "blue",
+      "servingVersionId": "cmx1pt7qk000112vmzz2mqti1"
+    },
+    "createdAt": "2026-11-29T10:48:01.573Z"
+  },
+  {
+    "id": "cmx1ptyjy05s912vmdxpe1qjl",
+    "deploymentId": "cmx1ptyjy05s812vmtc3yq7mp",
+    "action": "pending",
+    "details": {
+      "trafficPercent": 10,
+      "stableVersionId": "cmx1pt7qk000112vmzz2mqti1",
+      "candidateVersionId": "cmx1pt7r8000712vmfpglofe8"
+    },
+    "createdAt": "2026-11-29T10:48:01.582Z"
+  },
+  {
+    "id": "cmx1ptyk205sb12vm7ud7vafd",
+    "deploymentId": "cmx1ptyjy05s812vmtc3yq7mp",
+    "action": "preparing",
+    "details": {},
+    "createdAt": "2026-11-29T10:48:01.586Z"
+  },
+  {
+    "id": "cmx1ptyka05sd12vmf1uz10mo",
+    "deploymentId": "cmx1ptyjy05s812vmtc3yq7mp",
+    "action": "starting",
+    "details": {},
+    "createdAt": "2026-11-29T10:48:01.594Z"
+  },
+  {
+    "id": "cmx1ptyko05sf12vmmnffiltk",
+    "deploymentId": "cmx1ptyjy05s812vmtc3yq7mp",
+    "action": "healthy",
+    "details": {},
+    "createdAt": "2026-11-29T10:48:01.608Z"
+  },
+  {
+    "id": "cmx1ptyl305sh12vm7mdsb398",
+    "deploymentId": "cmx1ptyjy05s812vmtc3yq7mp",
+    "action": "active",
+    "details": {
+      "stableVersionId": "cmx1pt7qk000112vmzz2mqti1",
+      "candidateVersionId": "cmx1pt7r8000712vmfpglofe8"
+    },
+    "createdAt": "2026-11-29T10:48:01.623Z"
+  },
+  {
+    "id": "cmx1pundm0auj12vm9ym5cm1r",
+    "deploymentId": "cmx1ptyjy05s812vmtc3yq7mp",
+    "action": "rollback",
+    "details": {
+      "servingSlot": "blue",
+      "servingVersionId": "cmx1pt7qk000112vmzz2mqti1"
+    },
+    "createdAt": "2026-11-29T10:48:33.754Z"
+  },
+  {
+    "id": "cmx1pundw0aum12vmvm90uv4r",
+    "deploymentId": "cmx1pundv0aul12vmgnrlt8b4",
+    "action": "pending",
+    "details": {
+      "trafficPercent": 10,
+      "stableVersionId": "cmx1pt7qk000112vmzz2mqti1",
+      "candidateVersionId": "cmx1pt7r8000712vmfpglofe8"
+    },
+    "createdAt": "2026-11-29T10:48:33.764Z"
+  },
+  {
+    "id": "cmx1pune00auo12vmonm5z6eg",
+    "deploymentId": "cmx1pundv0aul12vmgnrlt8b4",
+    "action": "preparing",
+    "details": {},
+    "createdAt": "2026-11-29T10:48:33.768Z"
+  },
+  {
+    "id": "cmx1pune90auq12vmd9hwcjb1",
+    "deploymentId": "cmx1pundv0aul12vmgnrlt8b4",
+    "action": "starting",
+    "details": {},
+    "createdAt": "2026-11-29T10:48:33.777Z"
+  },
+  {
+    "id": "cmx1punem0aus12vmj8c1ckzb",
+    "deploymentId": "cmx1pundv0aul12vmgnrlt8b4",
+    "action": "healthy",
+    "details": {},
+    "createdAt": "2026-11-29T10:48:33.790Z"
+  },
+  {
+    "id": "cmx1punf00auu12vmlni5w0c2",
+    "deploymentId": "cmx1pundv0aul12vmgnrlt8b4",
+    "action": "active",
+    "details": {
+      "stableVersionId": "cmx1pt7qk000112vmzz2mqti1",
+      "candidateVersionId": "cmx1pt7r8000712vmfpglofe8"
+    },
+    "createdAt": "2026-11-29T10:48:33.804Z"
+  },
+  {
+    "id": "cmx1pvc7f0fu412vmuc4hmyl6",
+    "deploymentId": "cmx1pundv0aul12vmgnrlt8b4",
+    "action": "rollback",
+    "details": {
+      "servingSlot": "blue",
+      "servingVersionId": "cmx1pt7qk000112vmzz2mqti1"
+    },
+    "createdAt": "2026-11-29T10:49:05.931Z"
+  },
+  {
+    "id": "cmx1pvc7n0fu712vmy55is8ih",
+    "deploymentId": "cmx1pvc7n0fu612vmrth0smuv",
+    "action": "pending",
+    "details": {
+      "trafficPercent": 10,
+      "stableVersionId": "cmx1pt7qk000112vmzz2mqti1",
+      "candidateVersionId": "cmx1pt7r8000712vmfpglofe8"
+    },
+    "createdAt": "2026-11-29T10:49:05.939Z"
+  },
+  {
+    "id": "cmx1pvc7q0fu912vm3jtih392",
+    "deploymentId": "cmx1pvc7n0fu612vmrth0smuv",
+    "action": "preparing",
+    "details": {},
+    "createdAt": "2026-11-29T10:49:05.942Z"
+  },
+  {
+    "id": "cmx1pvc7y0fub12vma0oc8mxv",
+    "deploymentId": "cmx1pvc7n0fu612vmrth0smuv",
+    "action": "starting",
+    "details": {},
+    "createdAt": "2026-11-29T10:49:05.950Z"
+  },
+  {
+    "id": "cmx1pvc8b0fud12vmr1tz9ygr",
+    "deploymentId": "cmx1pvc7n0fu612vmrth0smuv",
+    "action": "healthy",
+    "details": {},
+    "createdAt": "2026-11-29T10:49:05.963Z"
+  },
+  {
+    "id": "cmx1pvc8q0fuf12vmb1ltof2j",
+    "deploymentId": "cmx1pvc7n0fu612vmrth0smuv",
+    "action": "active",
+    "details": {
+      "stableVersionId": "cmx1pt7qk000112vmzz2mqti1",
+      "candidateVersionId": "cmx1pt7r8000712vmfpglofe8"
+    },
+    "createdAt": "2026-11-29T10:49:05.978Z"
+  },
+  {
+    "id": "cmx1pw15m0krz12vmxlznlu9b",
+    "deploymentId": "cmx1pvc7n0fu612vmrth0smuv",
+    "action": "rollback",
+    "details": {
+      "servingSlot": "blue",
+      "servingVersionId": "cmx1pt7qk000112vmzz2mqti1"
+    },
+    "createdAt": "2026-11-29T10:49:38.266Z"
+  },
+  {
+    "id": "cmx1pw15w0ks212vmzuutmubj",
+    "deploymentId": "cmx1pw15v0ks112vmcobauup7",
+    "action": "pending",
+    "details": {
+      "trafficPercent": 10,
+      "stableVersionId": "cmx1pt7qk000112vmzz2mqti1",
+      "candidateVersionId": "cmx1pt7r8000712vmfpglofe8"
+    },
+    "createdAt": "2026-11-29T10:49:38.276Z"
+  },
+  {
+    "id": "cmx1pw1600ks412vmc5rnhn2n",
+    "deploymentId": "cmx1pw15v0ks112vmcobauup7",
+    "action": "preparing",
+    "details": {},
+    "createdAt": "2026-11-29T10:49:38.280Z"
+  },
+  {
+    "id": "cmx1pw1690ks612vmx4pyihns",
+    "deploymentId": "cmx1pw15v0ks112vmcobauup7",
+    "action": "starting",
+    "details": {},
+    "createdAt": "2026-11-29T10:49:38.289Z"
+  },
+  {
+    "id": "cmx1pw16n0ks812vme3zjh1c4",
+    "deploymentId": "cmx1pw15v0ks112vmcobauup7",
+    "action": "healthy",
+    "details": {},
+    "createdAt": "2026-11-29T10:49:38.303Z"
+  },
+  {
+    "id": "cmx1pw1730ksa12vmyq5xzr29",
+    "deploymentId": "cmx1pw15v0ks112vmcobauup7",
+    "action": "active",
+    "details": {
+      "stableVersionId": "cmx1pt7qk000112vmzz2mqti1",
+      "candidateVersionId": "cmx1pt7r8000712vmfpglofe8"
+    },
+    "createdAt": "2026-11-29T10:49:38.319Z"
+  },
+  {
+    "id": "cmx1pwq200pqs12vm0mwnvnfp",
+    "deploymentId": "cmx1pw15v0ks112vmcobauup7",
+    "action": "rollback",
+    "details": {
+      "servingSlot": "blue",
+      "servingVersionId": "cmx1pt7qk000112vmzz2mqti1"
+    },
+    "createdAt": "2026-11-29T10:50:10.536Z"
+  },
+  {
+    "id": "cmx1pwq2a0pqv12vmwwpym57d",
+    "deploymentId": "cmx1pwq290pqu12vmbh1xba30",
+    "action": "pending",
+    "details": {
+      "trafficPercent": 10,
+      "stableVersionId": "cmx1pt7qk000112vmzz2mqti1",
+      "candidateVersionId": "cmx1pt7rm000a12vmgkpqa8ob"
+    },
+    "createdAt": "2026-11-29T10:50:10.546Z"
+  },
+  {
+    "id": "cmx1pwq2d0pqx12vme5ae4fzr",
+    "deploymentId": "cmx1pwq290pqu12vmbh1xba30",
+    "action": "preparing",
+    "details": {},
+    "createdAt": "2026-11-29T10:50:10.549Z"
+  },
+  {
+    "id": "cmx1pwq2m0pqz12vms5xwyckt",
+    "deploymentId": "cmx1pwq290pqu12vmbh1xba30",
+    "action": "starting",
+    "details": {},
+    "createdAt": "2026-11-29T10:50:10.558Z"
+  },
+  {
+    "id": "cmx1pwq300pr112vmfpt2oi1q",
+    "deploymentId": "cmx1pwq290pqu12vmbh1xba30",
+    "action": "healthy",
+    "details": {},
+    "createdAt": "2026-11-29T10:50:10.572Z"
+  },
+  {
+    "id": "cmx1pwq3f0pr312vmptxj8fsh",
+    "deploymentId": "cmx1pwq290pqu12vmbh1xba30",
+    "action": "active",
+    "details": {
+      "stableVersionId": "cmx1pt7qk000112vmzz2mqti1",
+      "candidateVersionId": "cmx1pt7rm000a12vmgkpqa8ob"
+    },
+    "createdAt": "2026-11-29T10:50:10.587Z"
+  },
+  {
+    "id": "cmx1pxfiy0r4o12vm5ltn8a3y",
+    "deploymentId": "cmx1pwq290pqu12vmbh1xba30",
+    "action": "rollback",
+    "details": {
+      "servingSlot": "blue",
+      "servingVersionId": "cmx1pt7qk000112vmzz2mqti1"
+    },
+    "createdAt": "2026-11-29T10:50:43.546Z"
+  },
+  {
+    "id": "cmx1pxfj70r4r12vmkn4ztlxu",
+    "deploymentId": "cmx1pxfj60r4q12vmfs7ha4gd",
+    "action": "pending",
+    "details": {
+      "trafficPercent": 10,
+      "stableVersionId": "cmx1pt7qk000112vmzz2mqti1",
+      "candidateVersionId": "cmx1pt7rm000a12vmgkpqa8ob"
+    },
+    "createdAt": "2026-11-29T10:50:43.555Z"
+  },
+  {
+    "id": "cmx1pxfjb0r4t12vmzma8z3ad",
+    "deploymentId": "cmx1pxfj60r4q12vmfs7ha4gd",
+    "action": "preparing",
+    "details": {},
+    "createdAt": "2026-11-29T10:50:43.559Z"
+  },
+  {
+    "id": "cmx1pxfjl0r4v12vmuv5gyp1m",
+    "deploymentId": "cmx1pxfj60r4q12vmfs7ha4gd",
+    "action": "starting",
+    "details": {},
+    "createdAt": "2026-11-29T10:50:43.569Z"
+  },
+  {
+    "id": "cmx1pxfk20r4x12vmoz04vk8l",
+    "deploymentId": "cmx1pxfj60r4q12vmfs7ha4gd",
+    "action": "healthy",
+    "details": {},
+    "createdAt": "2026-11-29T10:50:43.586Z"
+  },
+  {
+    "id": "cmx1pxfkj0r4z12vmeb59fy7l",
+    "deploymentId": "cmx1pxfj60r4q12vmfs7ha4gd",
+    "action": "active",
+    "details": {
+      "stableVersionId": "cmx1pt7qk000112vmzz2mqti1",
+      "candidateVersionId": "cmx1pt7rm000a12vmgkpqa8ob"
+    },
+    "createdAt": "2026-11-29T10:50:43.603Z"
+  },
+  {
+    "id": "cmx1py57w0sfy12vm3cs0d6q7",
+    "deploymentId": "cmx1pxfj60r4q12vmfs7ha4gd",
+    "action": "rollback",
+    "details": {
+      "servingSlot": "blue",
+      "servingVersionId": "cmx1pt7qk000112vmzz2mqti1"
+    },
+    "createdAt": "2026-11-29T10:51:16.844Z"
+  },
+  {
+    "id": "cmx1py5890sg112vmf555brz9",
+    "deploymentId": "cmx1py5880sg012vmvlkmjcno",
+    "action": "pending",
+    "details": {
+      "trafficPercent": 10,
+      "stableVersionId": "cmx1pt7qk000112vmzz2mqti1",
+      "candidateVersionId": "cmx1pt7rm000a12vmgkpqa8ob"
+    },
+    "createdAt": "2026-11-29T10:51:16.857Z"
+  },
+  {
+    "id": "cmx1py58d0sg312vmeawpdi67",
+    "deploymentId": "cmx1py5880sg012vmvlkmjcno",
+    "action": "preparing",
+    "details": {},
+    "createdAt": "2026-11-29T10:51:16.861Z"
+  },
+  {
+    "id": "cmx1py58n0sg512vmk3k2emar",
+    "deploymentId": "cmx1py5880sg012vmvlkmjcno",
+    "action": "starting",
+    "details": {},
+    "createdAt": "2026-11-29T10:51:16.871Z"
+  },
+  {
+    "id": "cmx1py5970sg712vmwdpfvo45",
+    "deploymentId": "cmx1py5880sg012vmvlkmjcno",
+    "action": "healthy",
+    "details": {},
+    "createdAt": "2026-11-29T10:51:16.891Z"
+  },
+  {
+    "id": "cmx1py59x0sg912vmep936ajt",
+    "deploymentId": "cmx1py5880sg012vmvlkmjcno",
+    "action": "active",
+    "details": {
+      "stableVersionId": "cmx1pt7qk000112vmzz2mqti1",
+      "candidateVersionId": "cmx1pt7rm000a12vmgkpqa8ob"
+    },
+    "createdAt": "2026-11-29T10:51:16.917Z"
+  },
+  {
+    "id": "cmx1pyusi0tsm12vmhjb8ehd4",
+    "deploymentId": "cmx1py5880sg012vmvlkmjcno",
+    "action": "rollback",
+    "details": {
+      "servingSlot": "blue",
+      "servingVersionId": "cmx1pt7qk000112vmzz2mqti1"
+    },
+    "createdAt": "2026-11-29T10:51:49.986Z"
+  },
+  {
+    "id": "cmx1pyuss0tsp12vmw75jz7tx",
+    "deploymentId": "cmx1pyuss0tso12vmda5un29b",
+    "action": "pending",
+    "details": {
+      "trafficPercent": 10,
+      "stableVersionId": "cmx1pt7qk000112vmzz2mqti1",
+      "candidateVersionId": "cmx1pt7rm000a12vmgkpqa8ob"
+    },
+    "createdAt": "2026-11-29T10:51:49.996Z"
+  },
+  {
+    "id": "cmx1pyusw0tsr12vmben44n2u",
+    "deploymentId": "cmx1pyuss0tso12vmda5un29b",
+    "action": "preparing",
+    "details": {},
+    "createdAt": "2026-11-29T10:51:50.000Z"
+  },
+  {
+    "id": "cmx1pyut50tst12vm13vv1koj",
+    "deploymentId": "cmx1pyuss0tso12vmda5un29b",
+    "action": "starting",
+    "details": {},
+    "createdAt": "2026-11-29T10:51:50.009Z"
+  },
+  {
+    "id": "cmx1pyutl0tsv12vmb9s4t487",
+    "deploymentId": "cmx1pyuss0tso12vmda5un29b",
+    "action": "healthy",
+    "details": {},
+    "createdAt": "2026-11-29T10:51:50.025Z"
+  },
+  {
+    "id": "cmx1pyuu10tsx12vm4ry2arta",
+    "deploymentId": "cmx1pyuss0tso12vmda5un29b",
+    "action": "active",
+    "details": {
+      "stableVersionId": "cmx1pt7qk000112vmzz2mqti1",
+      "candidateVersionId": "cmx1pt7rm000a12vmgkpqa8ob"
+    },
+    "createdAt": "2026-11-29T10:51:50.041Z"
+  },
+  {
+    "id": "cmx1pzkbt0v4i12vmz8nevcqg",
+    "deploymentId": "cmx1pyuss0tso12vmda5un29b",
+    "action": "rollback",
+    "details": {
+      "servingSlot": "blue",
+      "servingVersionId": "cmx1pt7qk000112vmzz2mqti1"
+    },
+    "createdAt": "2026-11-29T10:52:23.081Z"
+  },
+  {
+    "id": "cmx1pzkc30v4l12vm62jmiaz9",
+    "deploymentId": "cmx1pzkc20v4k12vmqiq9e8v3",
+    "action": "pending",
+    "details": {
+      "trafficPercent": 10,
+      "stableVersionId": "cmx1pt7qk000112vmzz2mqti1",
+      "candidateVersionId": "cmx1pt7rm000a12vmgkpqa8ob"
+    },
+    "createdAt": "2026-11-29T10:52:23.091Z"
+  },
+  {
+    "id": "cmx1pzkc60v4n12vma1tadhu8",
+    "deploymentId": "cmx1pzkc20v4k12vmqiq9e8v3",
+    "action": "preparing",
+    "details": {},
+    "createdAt": "2026-11-29T10:52:23.094Z"
+  },
+  {
+    "id": "cmx1pzkcg0v4p12vm0bz481sa",
+    "deploymentId": "cmx1pzkc20v4k12vmqiq9e8v3",
+    "action": "starting",
+    "details": {},
+    "createdAt": "2026-11-29T10:52:23.104Z"
+  },
+  {
+    "id": "cmx1pzkcv0v4r12vmzoeuime3",
+    "deploymentId": "cmx1pzkc20v4k12vmqiq9e8v3",
+    "action": "healthy",
+    "details": {},
+    "createdAt": "2026-11-29T10:52:23.119Z"
+  },
+  {
+    "id": "cmx1pzkdd0v4t12vm195bivwy",
+    "deploymentId": "cmx1pzkc20v4k12vmqiq9e8v3",
+    "action": "active",
+    "details": {
+      "stableVersionId": "cmx1pt7qk000112vmzz2mqti1",
+      "candidateVersionId": "cmx1pt7rm000a12vmgkpqa8ob"
+    },
+    "createdAt": "2026-11-29T10:52:23.137Z"
+  },
+  {
+    "id": "cmx1q09sj0whn12vmj5ilqxhb",
+    "deploymentId": "cmx1pzkc20v4k12vmqiq9e8v3",
+    "action": "rollback",
+    "details": {
+      "servingSlot": "blue",
+      "servingVersionId": "cmx1pt7qk000112vmzz2mqti1"
+    },
+    "createdAt": "2026-11-29T10:52:56.083Z"
+  },
+  {
+    "id": "cmx1q09st0whq12vmsqdchqdb",
+    "deploymentId": "cmx1q09ss0whp12vmjyf5tuiy",
+    "action": "pending",
+    "details": {
+      "trafficPercent": 0,
+      "stableVersionId": "cmx1pt7qk000112vmzz2mqti1",
+      "candidateVersionId": "cmx1pt7r0000412vmmh8xx36y"
+    },
+    "createdAt": "2026-11-29T10:52:56.093Z"
+  },
+  {
+    "id": "cmx1q09sw0whs12vm49j9mgjv",
+    "deploymentId": "cmx1q09ss0whp12vmjyf5tuiy",
+    "action": "preparing",
+    "details": {},
+    "createdAt": "2026-11-29T10:52:56.096Z"
+  },
+  {
+    "id": "cmx1q09t50whu12vm1fip1ycd",
+    "deploymentId": "cmx1q09ss0whp12vmjyf5tuiy",
+    "action": "starting",
+    "details": {},
+    "createdAt": "2026-11-29T10:52:56.105Z"
+  },
+  {
+    "id": "cmx1q09tk0whw12vms2dlp8nv",
+    "deploymentId": "cmx1q09ss0whp12vmjyf5tuiy",
+    "action": "healthy",
+    "details": {},
+    "createdAt": "2026-11-29T10:52:56.120Z"
+  },
+  {
+    "id": "cmx1q09tz0why12vmhybirts2",
+    "deploymentId": "cmx1q09ss0whp12vmjyf5tuiy",
+    "action": "active",
+    "details": {
+      "stableVersionId": "cmx1pt7qk000112vmzz2mqti1",
+      "candidateVersionId": "cmx1pt7r0000412vmmh8xx36y"
+    },
+    "createdAt": "2026-11-29T10:52:56.135Z"
+  },
+  {
+    "id": "cmx1q09vt0wil12vm9kx1flaw",
+    "deploymentId": "cmx1q09ss0whp12vmjyf5tuiy",
+    "action": "promote",
+    "details": {
+      "servingSlot": "green",
+      "servingVersionId": "cmx1pt7r0000412vmmh8xx36y"
+    },
+    "createdAt": "2026-11-29T10:52:56.201Z"
+  },
+  {
+    "id": "cmx1q09y90wjg12vmqwe3yy65",
+    "deploymentId": "cmx1q09ss0whp12vmjyf5tuiy",
+    "action": "rollback",
+    "details": {
+      "servingSlot": "blue",
+      "servingVersionId": "cmx1pt7qk000112vmzz2mqti1"
+    },
+    "createdAt": "2026-11-29T10:52:56.289Z"
+  },
+  {
+    "id": "cmx1q09ye0wjj12vmoabh6rp4",
+    "deploymentId": "cmx1q09ye0wji12vmvebely5i",
+    "action": "pending",
+    "details": {
+      "trafficPercent": 0,
+      "stableVersionId": "cmx1pt7qk000112vmzz2mqti1",
+      "candidateVersionId": "cmx1pt7r0000412vmmh8xx36y"
+    },
+    "createdAt": "2026-11-29T10:52:56.294Z"
+  },
+  {
+    "id": "cmx1q09yi0wjl12vmooycm70n",
+    "deploymentId": "cmx1q09ye0wji12vmvebely5i",
+    "action": "preparing",
+    "details": {},
+    "createdAt": "2026-11-29T10:52:56.298Z"
+  },
+  {
+    "id": "cmx1q09yq0wjn12vmmonuj70v",
+    "deploymentId": "cmx1q09ye0wji12vmvebely5i",
+    "action": "starting",
+    "details": {},
+    "createdAt": "2026-11-29T10:52:56.306Z"
+  },
+  {
+    "id": "cmx1q09z30wjp12vmufow757p",
+    "deploymentId": "cmx1q09ye0wji12vmvebely5i",
+    "action": "healthy",
+    "details": {},
+    "createdAt": "2026-11-29T10:52:56.319Z"
+  },
+  {
+    "id": "cmx1q09zi0wjr12vmqwhzeqtl",
+    "deploymentId": "cmx1q09ye0wji12vmvebely5i",
+    "action": "active",
+    "details": {
+      "stableVersionId": "cmx1pt7qk000112vmzz2mqti1",
+      "candidateVersionId": "cmx1pt7r0000412vmmh8xx36y"
+    },
+    "createdAt": "2026-11-29T10:52:56.334Z"
+  },
+  {
+    "id": "cmx1q0a1j0wkh12vmo58wx07d",
+    "deploymentId": "cmx1q09ye0wji12vmvebely5i",
+    "action": "promote",
+    "details": {
+      "servingSlot": "green",
+      "servingVersionId": "cmx1pt7r0000412vmmh8xx36y"
+    },
+    "createdAt": "2026-11-29T10:52:56.407Z"
+  },
+  {
+    "id": "cmx1q0a3j0wlc12vmhr77pm7x",
+    "deploymentId": "cmx1q09ye0wji12vmvebely5i",
+    "action": "rollback",
+    "details": {
+      "servingSlot": "blue",
+      "servingVersionId": "cmx1pt7qk000112vmzz2mqti1"
+    },
+    "createdAt": "2026-11-29T10:52:56.479Z"
+  },
+  {
+    "id": "cmx1q0a3p0wlf12vmsh6rc1iv",
+    "deploymentId": "cmx1q0a3p0wle12vmc7x9yjr3",
+    "action": "pending",
+    "details": {
+      "trafficPercent": 0,
+      "stableVersionId": "cmx1pt7qk000112vmzz2mqti1",
+      "candidateVersionId": "cmx1pt7r0000412vmmh8xx36y"
+    },
+    "createdAt": "2026-11-29T10:52:56.485Z"
+  },
+  {
+    "id": "cmx1q0a3s0wlh12vmx7bov4u9",
+    "deploymentId": "cmx1q0a3p0wle12vmc7x9yjr3",
+    "action": "preparing",
+    "details": {},
+    "createdAt": "2026-11-29T10:52:56.488Z"
+  },
+  {
+    "id": "cmx1q0a410wlj12vmfc8ldqqm",
+    "deploymentId": "cmx1q0a3p0wle12vmc7x9yjr3",
+    "action": "starting",
+    "details": {},
+    "createdAt": "2026-11-29T10:52:56.497Z"
+  },
+  {
+    "id": "cmx1q0a4e0wll12vmnvzg9nqa",
+    "deploymentId": "cmx1q0a3p0wle12vmc7x9yjr3",
+    "action": "healthy",
+    "details": {},
+    "createdAt": "2026-11-29T10:52:56.510Z"
+  },
+  {
+    "id": "cmx1q0a4s0wln12vmup3a1t7j",
+    "deploymentId": "cmx1q0a3p0wle12vmc7x9yjr3",
+    "action": "active",
+    "details": {
+      "stableVersionId": "cmx1pt7qk000112vmzz2mqti1",
+      "candidateVersionId": "cmx1pt7r0000412vmmh8xx36y"
+    },
+    "createdAt": "2026-11-29T10:52:56.524Z"
+  },
+  {
+    "id": "cmx1q0a6p0wmd12vml5wrjxno",
+    "deploymentId": "cmx1q0a3p0wle12vmc7x9yjr3",
+    "action": "promote",
+    "details": {
+      "servingSlot": "green",
+      "servingVersionId": "cmx1pt7r0000412vmmh8xx36y"
+    },
+    "createdAt": "2026-11-29T10:52:56.593Z"
+  },
+  {
+    "id": "cmx1q0a930wn612vmyp9kmo57",
+    "deploymentId": "cmx1q0a3p0wle12vmc7x9yjr3",
+    "action": "rollback",
+    "details": {
+      "servingSlot": "blue",
+      "servingVersionId": "cmx1pt7qk000112vmzz2mqti1"
+    },
+    "createdAt": "2026-11-29T10:52:56.679Z"
+  },
+  {
+    "id": "cmx1q0a990wn912vmbzha4l8z",
+    "deploymentId": "cmx1q0a990wn812vmyflrdn2w",
+    "action": "pending",
+    "details": {
+      "trafficPercent": 0,
+      "stableVersionId": "cmx1pt7qk000112vmzz2mqti1",
+      "candidateVersionId": "cmx1pt7r0000412vmmh8xx36y"
+    },
+    "createdAt": "2026-11-29T10:52:56.685Z"
+  },
+  {
+    "id": "cmx1q0a9c0wnb12vmsez1h1i9",
+    "deploymentId": "cmx1q0a990wn812vmyflrdn2w",
+    "action": "preparing",
+    "details": {},
+    "createdAt": "2026-11-29T10:52:56.688Z"
+  },
+  {
+    "id": "cmx1q0a9l0wnd12vmlfioeuxh",
+    "deploymentId": "cmx1q0a990wn812vmyflrdn2w",
+    "action": "starting",
+    "details": {},
+    "createdAt": "2026-11-29T10:52:56.697Z"
+  },
+  {
+    "id": "cmx1q0a9y0wnf12vmsuf97ywt",
+    "deploymentId": "cmx1q0a990wn812vmyflrdn2w",
+    "action": "healthy",
+    "details": {},
+    "createdAt": "2026-11-29T10:52:56.710Z"
+  },
+  {
+    "id": "cmx1q0aab0wnh12vm2g5vnk1s",
+    "deploymentId": "cmx1q0a990wn812vmyflrdn2w",
+    "action": "active",
+    "details": {
+      "stableVersionId": "cmx1pt7qk000112vmzz2mqti1",
+      "candidateVersionId": "cmx1pt7r0000412vmmh8xx36y"
+    },
+    "createdAt": "2026-11-29T10:52:56.723Z"
+  },
+  {
+    "id": "cmx1q0ac20wo712vmmdcjvp10",
+    "deploymentId": "cmx1q0a990wn812vmyflrdn2w",
+    "action": "promote",
+    "details": {
+      "servingSlot": "green",
+      "servingVersionId": "cmx1pt7r0000412vmmh8xx36y"
+    },
+    "createdAt": "2026-11-29T10:52:56.786Z"
+  },
+  {
+    "id": "cmx1q0aeh0wp112vmy99ds5pw",
+    "deploymentId": "cmx1q0a990wn812vmyflrdn2w",
+    "action": "rollback",
+    "details": {
+      "servingSlot": "blue",
+      "servingVersionId": "cmx1pt7qk000112vmzz2mqti1"
+    },
+    "createdAt": "2026-11-29T10:52:56.873Z"
+  },
+  {
+    "id": "cmx1q0aen0wp412vmbzmdrsg2",
+    "deploymentId": "cmx1q0aen0wp312vm9ju2gp6k",
+    "action": "pending",
+    "details": {
+      "trafficPercent": 0,
+      "stableVersionId": "cmx1pt7qk000112vmzz2mqti1",
+      "candidateVersionId": "cmx1pt7r0000412vmmh8xx36y"
+    },
+    "createdAt": "2026-11-29T10:52:56.879Z"
+  },
+  {
+    "id": "cmx1q0aeq0wp612vmnrp4jf21",
+    "deploymentId": "cmx1q0aen0wp312vm9ju2gp6k",
+    "action": "preparing",
+    "details": {},
+    "createdAt": "2026-11-29T10:52:56.882Z"
+  },
+  {
+    "id": "cmx1q0aey0wp812vmlasm5nru",
+    "deploymentId": "cmx1q0aen0wp312vm9ju2gp6k",
+    "action": "starting",
+    "details": {},
+    "createdAt": "2026-11-29T10:52:56.890Z"
+  },
+  {
+    "id": "cmx1q0afc0wpa12vmyengk2eo",
+    "deploymentId": "cmx1q0aen0wp312vm9ju2gp6k",
+    "action": "healthy",
+    "details": {},
+    "createdAt": "2026-11-29T10:52:56.904Z"
+  },
+  {
+    "id": "cmx1q0afq0wpc12vmlahag8dh",
+    "deploymentId": "cmx1q0aen0wp312vm9ju2gp6k",
+    "action": "active",
+    "details": {
+      "stableVersionId": "cmx1pt7qk000112vmzz2mqti1",
+      "candidateVersionId": "cmx1pt7r0000412vmmh8xx36y"
+    },
+    "createdAt": "2026-11-29T10:52:56.918Z"
+  },
+  {
+    "id": "cmx1q0ahy0wpy12vmm891z614",
+    "deploymentId": "cmx1q0aen0wp312vm9ju2gp6k",
+    "action": "promote",
+    "details": {
+      "servingSlot": "green",
+      "servingVersionId": "cmx1pt7r0000412vmmh8xx36y"
+    },
+    "createdAt": "2026-11-29T10:52:56.998Z"
+  },
+  {
+    "id": "cmx1q0ak60wqx12vmwdkrovty",
+    "deploymentId": "cmx1q0aen0wp312vm9ju2gp6k",
+    "action": "rollback",
+    "details": {
+      "servingSlot": "blue",
+      "servingVersionId": "cmx1pt7qk000112vmzz2mqti1"
+    },
+    "createdAt": "2026-11-29T10:52:57.078Z"
+  }
+]

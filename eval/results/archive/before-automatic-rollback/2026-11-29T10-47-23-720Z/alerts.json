@@ -1,0 +1,57 @@
+[
+  {
+    "id": "9846b9fd-2320-4924-80c8-cd807a2806f5",
+    "fingerprint": "drift_cmx1pt7qk000112vmzz2mqti1:2026-11-29T10:45:00.000Z",
+    "kind": "drift_cmx1pt7qk000112vmzz2mqti1",
+    "severity": "warning",
+    "message": "Input drift detected for version cmx1pt7qk000112vmzz2mqti1",
+    "observed": 0.605,
+    "threshold": 0.5,
+    "windowStart": "2026-11-29T10:45:00.000Z",
+    "createdAt": "2026-11-29T10:47:29.501Z"
+  },
+  {
+    "id": "36738b0f-5790-4e43-b30e-3cca0ae10a79",
+    "fingerprint": "drift_cmx1pt7r0000412vmmh8xx36y:2026-11-29T10:45:00.000Z",
+    "kind": "drift_cmx1pt7r0000412vmmh8xx36y",
+    "severity": "warning",
+    "message": "Input drift detected for version cmx1pt7r0000412vmmh8xx36y",
+    "observed": 0.593,
+    "threshold": 0.5,
+    "windowStart": "2026-11-29T10:45:00.000Z",
+    "createdAt": "2026-11-29T10:47:29.503Z"
+  },
+  {
+    "id": "59a376b6-e812-4eb5-b611-7832e2d40c18",
+    "fingerprint": "drift_cmx1pt7rm000a12vmgkpqa8ob:2026-11-29T10:50:00.000Z",
+    "kind": "drift_cmx1pt7rm000a12vmgkpqa8ob",
+    "severity": "warning",
+    "message": "Input drift detected for version cmx1pt7rm000a12vmgkpqa8ob",
+    "observed": 0.605,
+    "threshold": 0.5,
+    "windowStart": "2026-11-29T10:50:00.000Z",
+    "createdAt": "2026-11-29T10:50:29.674Z"
+  },
+  {
+    "id": "43a410dc-d403-421c-b942-76b1566cc40b",
+    "fingerprint": "drift_cmx1pt7r0000412vmmh8xx36y:2026-11-29T10:50:00.000Z",
+    "kind": "drift_cmx1pt7r0000412vmmh8xx36y",
+    "severity": "warning",
+    "message": "Input drift detected for version cmx1pt7r0000412vmmh8xx36y",
+    "observed": 0.593,
+    "threshold": 0.5,
+    "windowStart": "2026-11-29T10:50:00.000Z",
+    "createdAt": "2026-11-29T10:50:29.676Z"
+  },
+  {
+    "id": "645f8b6a-a1df-4998-9270-33ab6c6ecd88",
+    "fingerprint": "drift_cmx1pt7qk000112vmzz2mqti1:2026-11-29T10:50:00.000Z",
+    "kind": "drift_cmx1pt7qk000112vmzz2mqti1",
+    "severity": "warning",
+    "message": "Input drift detected for version cmx1pt7qk000112vmzz2mqti1",
+    "observed": 0.605,
+    "threshold": 0.5,
+    "windowStart": "2026-11-29T10:50:00.000Z",
+    "createdAt": "2026-11-29T10:50:29.676Z"
+  }
+]

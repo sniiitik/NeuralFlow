@@ -18,6 +18,7 @@ Training is one part of delivering ML. A useful model also needs identifiable ve
 - Persistent deployment preparation, readiness verification, events, failure/retry, and idempotent creation.
 - Canary allocation, blue-green serving switches, and bounded shadow execution.
 - Promotion and rollback that change actual prediction routing.
+- Automatic canary rollback on candidate error-rate or p95 latency SLO breaches, with deployment-scoped samples and audited decisions.
 - Persisted request counts, throughput, error rate, p50/p95/p99, version distribution, runtime health, SLO measurements, and alerts.
 - Iris input mean-shift detection with minimum sample sizes. No accuracy claims without labels.
 - Better Auth sessions, administrator/operator/viewer access, origin validation, request limits, internal runtime credentials, and audit history.
@@ -108,6 +109,14 @@ npm run demo:traffic -- --count=100
 Setup registers/verifies only the reserved demo family and artifacts, activates v1 if no route exists, and preserves an existing route. It does not silently undo a rollout. The traffic command authenticates with your configured administrator account and sends one real request per second as ordinary user traffic; it never inserts metrics directly. Local state under `var/demo` contains identifiers, not credentials, and is ignored by Git.
 
 For a useful canary distribution, configure v1 → v2 at 10% candidate traffic in Deployments, then run `npm run demo:traffic -- --count=300` **before recording**. A few requests need not match 90/10 exactly.
+
+## Automatic canary rollback
+
+The monitoring worker evaluates active canaries every second (`MONITOR_ROLLBACK_POLL_MS`, default 1000). A canary rolls back when at least `MONITOR_ALERT_MIN_REQUESTS` candidate attempts (default 20) in its own five-minute window exceed the error budget (`100 - MONITOR_SLO_SUCCESS_PERCENT`, default 1%) or successful candidate p95 gateway latency exceeds `MONITOR_SLO_P95_MS` (default 80 ms). Candidate errors count even when stable fallback succeeds. Dashboard samples remain on a separate 30-second schedule.
+
+The worker checks the current route revision under the family lock, verifies stable readiness, and atomically restores stable-only routing. The rollback event/audit records the automatic trigger and measured breach. Paused, shadow, blue-green and completed rollouts are excluded. A failed stable readiness check preserves the route and is retried on a later poll. Already-routed in-flight requests may finish after rollback. Run the monitor service to enable this behavior.
+
+Run `node eval/run.mjs` for isolated, actual-request measurements and rollback regression checks; see `eval/README.md` and `eval/results/RESULTS.md`. Previous measured runs remain in timestamped directories.
 
 ## Testing
 

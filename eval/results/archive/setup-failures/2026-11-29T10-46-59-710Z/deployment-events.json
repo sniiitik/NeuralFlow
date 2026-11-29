@@ -1,0 +1,44 @@
+[
+  {
+    "id": "cmx1pspwh000hxxvm2gaqclns",
+    "deploymentId": "cmx1pspwg000gxxvmw87zuaus",
+    "action": "pending",
+    "details": {
+      "trafficPercent": 10,
+      "stableVersionId": "cmx1pspua0001xxvm3z70fos3",
+      "candidateVersionId": "cmx1pspup0004xxvmtdb5w6k2"
+    },
+    "createdAt": "2026-11-29T10:47:03.713Z"
+  },
+  {
+    "id": "cmx1pspwq000jxxvm420yfjyy",
+    "deploymentId": "cmx1pspwg000gxxvmw87zuaus",
+    "action": "preparing",
+    "details": {},
+    "createdAt": "2026-11-29T10:47:03.722Z"
+  },
+  {
+    "id": "cmx1pspx6000lxxvme9jepxwv",
+    "deploymentId": "cmx1pspwg000gxxvmw87zuaus",
+    "action": "starting",
+    "details": {},
+    "createdAt": "2026-11-29T10:47:03.738Z"
+  },
+  {
+    "id": "cmx1pspxt000nxxvmxdartj51",
+    "deploymentId": "cmx1pspwg000gxxvmw87zuaus",
+    "action": "healthy",
+    "details": {},
+    "createdAt": "2026-11-29T10:47:03.761Z"
+  },
+  {
+    "id": "cmx1pspyc000pxxvm3uyul063",
+    "deploymentId": "cmx1pspwg000gxxvmw87zuaus",
+    "action": "active",
+    "details": {
+      "stableVersionId": "cmx1pspua0001xxvm3z70fos3",
+      "candidateVersionId": "cmx1pspup0004xxvmtdb5w6k2"
+    },
+    "createdAt": "2026-11-29T10:47:03.780Z"
+  }
+]

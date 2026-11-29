@@ -231,16 +231,32 @@ export async function updateDeploymentTraffic(id: string, trafficPercent: number
   });
   return getDeployment(id);
 }
-export async function finishDeployment(id: string, action: "promote" | "rollback") {
+export type AutomaticRollback = {
+  expectedRouteRevision: number;
+  reason: string;
+  attempts: number;
+  failures: number;
+  errorPercent: number;
+  p95Ms: number | null;
+  sampledAt: string;
+  policy: { windowMs: number; minRequests: number; maxErrorPercent: number; p95Ms: number };
+};
+
+export async function finishDeployment(id: string, action: "promote" | "rollback", automatic?: AutomaticRollback) {
   const prisma = getPrisma();
   const initial = await prisma.registryDeployment.findUnique({ where: { id } });
   if (!initial) throw new ApiError(404, "deployment_not_found", "Deployment not found.");
   await prisma.$transaction(async (tx) => {
     await lock(tx, initial.familyId);
     const current = await tx.registryDeployment.findUniqueOrThrow({ where: { id } });
+    const route = await tx.servingRoute.findUnique({ where: { familyId: current.familyId } });
+    if (automatic && (action !== "rollback" || current.strategy !== "canary" || current.status !== "running" ||
+      current.lifecycleState !== "active" || route?.candidateDeploymentId !== id ||
+      route.revision !== automatic.expectedRouteRevision || route.trafficPercent <= 0)) {
+      throw new ApiError(409, "stale_rollback_sample", "Canary route changed after the rollback sample.");
+    }
     if (action === "promote" && current.status === "completed") return;
     if (action === "rollback" && current.status === "rolled_back") return;
-    const route = await tx.servingRoute.findUnique({ where: { familyId: current.familyId } });
     const afterPromotion = action === "rollback" && current.status === "completed" &&
       route?.activeVersionId === current.targetVersionId && route.activeSlot === current.candidateSlot &&
       route.revision === current.promotedRouteRevision && !route.candidateDeploymentId;
@@ -261,7 +277,8 @@ export async function finishDeployment(id: string, action: "promote" | "rollback
       status: action === "promote" ? "live" : "shadow", trafficPercent: action === "promote" ? 100 : 0, lastDeployedAt: new Date() } });
     await tx.modelRuntimeState.update({ where: { versionId: current.stableVersionId! }, data: {
       status: action === "promote" ? "shadow" : "live", trafficPercent: action === "promote" ? 0 : 100, lastDeployedAt: new Date() } });
-    await event(tx, id, action, { servingVersionId: nextVersionId, servingSlot: nextSlot });
+    await event(tx, id, action, { servingVersionId: nextVersionId, servingSlot: nextSlot,
+      ...(automatic ? { trigger: "automatic", breach: automatic } : { trigger: "manual" }) });
   }, { timeout: 30000 });
   return getDeployment(id);
 }

@@ -1,0 +1,50 @@
+{
+  "dateUTC": "2026-11-29T10:47:03.270Z",
+  "timezone": "Asia/Kolkata",
+  "config": {
+    "seed": 42,
+    "requests": 1000,
+    "concurrency": 8,
+    "canaryPercent": 10,
+    "faultTrialsPerMode": 5,
+    "faultObservationMs": 32000,
+    "faultConcurrency": 4,
+    "faultSleepMs": 500,
+    "blueGreenTrials": 5,
+    "blueGreenConcurrency": 4,
+    "blueGreenBeforeAfterRequests": 20,
+    "monitorIntervalMs": 30000,
+    "sloP95Ms": 80,
+    "sloSuccessPercent": 99,
+    "alertMinRequests": 20
+  },
+  "gitCommit": "46605f44463014a00764c5a8019db39e07223940",
+  "node": "v22.23.2",
+  "platform": "darwin",
+  "arch": "arm64",
+  "dataset": {
+    "version": "eval-iris-three-inputs-v1",
+    "sha256": "6a13ee1f50314f75b18535db2bb98abddb0edcd506bb3840cb0c55ec1a164f39",
+    "samples": [
+      {
+        "sepal_length": 5.1,
+        "sepal_width": 3.5,
+        "petal_length": 1.4,
+        "petal_width": 0.2
+      },
+      {
+        "sepal_length": 7,
+        "sepal_width": 3.2,
+        "petal_length": 4.7,
+        "petal_width": 1.4
+      },
+      {
+        "sepal_length": 6.3,
+        "sepal_width": 3.3,
+        "petal_length": 6,
+        "petal_width": 2.5
+      }
+    ]
+  },
+  "scope": "Actual inference API POST handler via local Node HTTP adapter; excludes Next.js middleware, authentication and TLS. Real PostgreSQL and two FastAPI runtimes. Release operations call production library functions."
+}

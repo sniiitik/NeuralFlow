@@ -1,0 +1,79 @@
+[
+  {
+    "id": "d10d26f1-19a8-4888-8764-f9949736d3b0",
+    "fingerprint": "success_rate:2026-11-29T10:55:00.000Z",
+    "kind": "success_rate",
+    "severity": "warning",
+    "message": "Inference success rate breached SLO",
+    "observed": 93.64,
+    "threshold": 99,
+    "windowStart": "2026-11-29T10:55:00.000Z",
+    "createdAt": "2026-11-29T10:59:34.159Z"
+  },
+  {
+    "id": "8493efda-2ada-46c4-88e2-89efcd130bb7",
+    "fingerprint": "drift_cmx1q8qwa0001vtvmo2nwjs70:2026-11-29T10:55:00.000Z",
+    "kind": "drift_cmx1q8qwa0001vtvmo2nwjs70",
+    "severity": "warning",
+    "message": "Input drift detected for version cmx1q8qwa0001vtvmo2nwjs70",
+    "observed": 0.607,
+    "threshold": 0.5,
+    "windowStart": "2026-11-29T10:55:00.000Z",
+    "createdAt": "2026-11-29T10:59:34.161Z"
+  },
+  {
+    "id": "e55da7c8-256a-4e70-8966-c8c5b7f4975a",
+    "fingerprint": "drift_cmx1q8qws0004vtvmvxm2ovhk:2026-11-29T10:55:00.000Z",
+    "kind": "drift_cmx1q8qws0004vtvmvxm2ovhk",
+    "severity": "warning",
+    "message": "Input drift detected for version cmx1q8qws0004vtvmvxm2ovhk",
+    "observed": 0.593,
+    "threshold": 0.5,
+    "windowStart": "2026-11-29T10:55:00.000Z",
+    "createdAt": "2026-11-29T10:59:34.162Z"
+  },
+  {
+    "id": "a05d4e1e-4c5e-4cfc-b574-d4299f21377b",
+    "fingerprint": "success_rate:2026-11-29T11:00:00.000Z",
+    "kind": "success_rate",
+    "severity": "warning",
+    "message": "Inference success rate breached SLO",
+    "observed": 97.87,
+    "threshold": 99,
+    "windowStart": "2026-11-29T11:00:00.000Z",
+    "createdAt": "2026-11-29T11:00:05.072Z"
+  },
+  {
+    "id": "73e15f9b-a7db-4f54-a374-1f24c9b5d229",
+    "fingerprint": "drift_cmx1q8qwa0001vtvmo2nwjs70:2026-11-29T11:00:00.000Z",
+    "kind": "drift_cmx1q8qwa0001vtvmo2nwjs70",
+    "severity": "warning",
+    "message": "Input drift detected for version cmx1q8qwa0001vtvmo2nwjs70",
+    "observed": 0.606,
+    "threshold": 0.5,
+    "windowStart": "2026-11-29T11:00:00.000Z",
+    "createdAt": "2026-11-29T11:00:05.073Z"
+  },
+  {
+    "id": "ad30f3bb-9004-499c-8a46-292343db618a",
+    "fingerprint": "drift_cmx1q8qws0004vtvmvxm2ovhk:2026-11-29T11:00:00.000Z",
+    "kind": "drift_cmx1q8qws0004vtvmvxm2ovhk",
+    "severity": "warning",
+    "message": "Input drift detected for version cmx1q8qws0004vtvmvxm2ovhk",
+    "observed": 0.603,
+    "threshold": 0.5,
+    "windowStart": "2026-11-29T11:00:00.000Z",
+    "createdAt": "2026-11-29T11:00:05.074Z"
+  },
+  {
+    "id": "4e23abfa-a68b-4de4-8167-6952c2903bea",
+    "fingerprint": "drift_cmx1q8qx9000avtvmmnnz91wi:2026-11-29T11:00:00.000Z",
+    "kind": "drift_cmx1q8qx9000avtvmmnnz91wi",
+    "severity": "warning",
+    "message": "Input drift detected for version cmx1q8qx9000avtvmmnnz91wi",
+    "observed": 0.605,
+    "threshold": 0.5,
+    "windowStart": "2026-11-29T11:00:00.000Z",
+    "createdAt": "2026-11-29T11:00:05.075Z"
+  }
+]

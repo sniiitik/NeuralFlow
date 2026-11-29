@@ -1,0 +1,56 @@
+{
+  "trial": 5,
+  "deploymentId": "cmx1q9cn002oavtvmsjv1idzl",
+  "firstBadResponseUnixMs": 1795950000255.1335,
+  "rollbackObservedUnixMs": 1795950004155,
+  "rollbackMs": 3899.866455078125,
+  "observationMs": 3899.866455078125,
+  "requestCount": 227,
+  "failedRequestsInObservedWindow": 0,
+  "failedCandidateAttempts": 0,
+  "failedCandidateAttemptsInObservedWindow": 0,
+  "failedRequestsAfterObservedWindow": 0,
+  "automaticRollbackEvent": {
+    "id": "cmx1q9g1h000ix0vmwcqcdfr0",
+    "deploymentId": "cmx1q9cn002oavtvmsjv1idzl",
+    "action": "rollback",
+    "details": {
+      "breach": {
+        "p95Ms": 517.144893449994,
+        "policy": {
+          "p95Ms": 80,
+          "windowMs": 300000,
+          "minRequests": 20,
+          "maxErrorPercent": 1
+        },
+        "reason": "latency_p95",
+        "attempts": 22,
+        "failures": 0,
+        "sampledAt": "2026-11-29T11:00:04.060Z",
+        "errorPercent": 0,
+        "expectedRouteRevision": 20
+      },
+      "trigger": "automatic",
+      "servingSlot": "blue",
+      "servingVersionId": "cmx1q8qwa0001vtvmo2nwjs70"
+    },
+    "createdAt": "2026-11-29T11:00:04.085Z"
+  },
+  "postRollbackStableVerified": true,
+  "fallbackResponses": 0,
+  "badRuntimeResponses": 25,
+  "finalRoute": {
+    "route": {
+      "familyId": "cmx1q8qw20000vtvm32du3x35",
+      "activeVersionId": "cmx1q8qwa0001vtvmo2nwjs70",
+      "candidateVersionId": null,
+      "candidateDeploymentId": null,
+      "trafficPercent": 0,
+      "revision": 21,
+      "updatedAt": "2026-11-29T11:00:04.080Z",
+      "activeSlot": "blue",
+      "candidateSlot": null
+    }
+  },
+  "automaticRollbackCompleted": true
+}

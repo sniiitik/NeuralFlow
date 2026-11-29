@@ -1,0 +1,26 @@
+{
+  "trial": 4,
+  "startedUnixMs": 1795950005311,
+  "completedUnixMs": 1795950005330,
+  "controlPlaneSwitchMs": 18.340000000003783,
+  "observedServingMs": 28.905375000002095,
+  "route": {
+    "route": {
+      "familyId": "cmx1q8qw20000vtvm32du3x35",
+      "activeVersionId": "cmx1q8qws0004vtvmvxm2ovhk",
+      "candidateVersionId": null,
+      "candidateDeploymentId": null,
+      "trafficPercent": 0,
+      "revision": 32,
+      "updatedAt": "2026-11-29T11:00:05.321Z",
+      "activeSlot": "green",
+      "candidateSlot": null
+    }
+  },
+  "requestCount": 53,
+  "duringRequestCount": 12,
+  "failedRequests": 0,
+  "confirmedV2": true,
+  "beforeAllV1": true,
+  "afterAllV2": true
+}

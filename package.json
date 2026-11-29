@@ -24,6 +24,7 @@
     "test": "node --import dotenv/config --import tsx --test tests/registry.test.mts tests/deployment-lifecycle.test.mts tests/advanced-routing.test.mts tests/monitoring.test.mts",
     "test:routing": "node --import dotenv/config --import tsx --test tests/advanced-routing.test.mts",
     "test:inference": "node --import dotenv/config --import tsx --test tests/inference.test.mts",
+    "test:rollback": "node --import dotenv/config --import tsx --test tests/automatic-rollback.test.mts",
     "test:security": "node --import dotenv/config --import tsx --test tests/security-unit.test.mts tests/security-http.test.mts",
     "test:ui": "node --import dotenv/config --import tsx tests/ui-smoke.mts",
     "env:init": "node scripts/env-init.mjs",

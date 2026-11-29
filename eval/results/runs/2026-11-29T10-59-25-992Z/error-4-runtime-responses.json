@@ -1,0 +1,362 @@
+[
+  {
+    "event": "runtime_request",
+    "request_id": "eval-42-error-4-8",
+    "path": "/v1/predict",
+    "status": 500,
+    "duration_ms": 0.747,
+    "completed_unix_ms": 1795949979322.8513
+  },
+  {
+    "event": "runtime_request",
+    "request_id": "eval-42-error-4-19",
+    "path": "/v1/predict",
+    "status": 500,
+    "duration_ms": 0.465,
+    "completed_unix_ms": 1795949979374.3965
+  },
+  {
+    "event": "runtime_request",
+    "request_id": "eval-42-error-4-20",
+    "path": "/v1/predict",
+    "status": 500,
+    "duration_ms": 0.482,
+    "completed_unix_ms": 1795949979396.3064
+  },
+  {
+    "event": "runtime_request",
+    "request_id": "eval-42-error-4-24",
+    "path": "/v1/predict",
+    "status": 500,
+    "duration_ms": 0.566,
+    "completed_unix_ms": 1795949979421.1697
+  },
+  {
+    "event": "runtime_request",
+    "request_id": "eval-42-error-4-40",
+    "path": "/v1/predict",
+    "status": 500,
+    "duration_ms": 0.419,
+    "completed_unix_ms": 1795949979506.1821
+  },
+  {
+    "event": "runtime_request",
+    "request_id": "eval-42-error-4-51",
+    "path": "/v1/predict",
+    "status": 500,
+    "duration_ms": 1.43,
+    "completed_unix_ms": 1795949979558.2454
+  },
+  {
+    "event": "runtime_request",
+    "request_id": "eval-42-error-4-92",
+    "path": "/v1/predict",
+    "status": 500,
+    "duration_ms": 0.569,
+    "completed_unix_ms": 1795949979770.8093
+  },
+  {
+    "event": "runtime_request",
+    "request_id": "eval-42-error-4-99",
+    "path": "/v1/predict",
+    "status": 500,
+    "duration_ms": 0.423,
+    "completed_unix_ms": 1795949979801.8708
+  },
+  {
+    "event": "runtime_request",
+    "request_id": "eval-42-error-4-118",
+    "path": "/v1/predict",
+    "status": 500,
+    "duration_ms": 0.878,
+    "completed_unix_ms": 1795949979896.6216
+  },
+  {
+    "event": "runtime_request",
+    "request_id": "eval-42-error-4-116",
+    "path": "/v1/predict",
+    "status": 500,
+    "duration_ms": 0.701,
+    "completed_unix_ms": 1795949979900.6145
+  },
+  {
+    "event": "runtime_request",
+    "request_id": "eval-42-error-4-117",
+    "path": "/v1/predict",
+    "status": 500,
+    "duration_ms": 1.513,
+    "completed_unix_ms": 1795949979900.683
+  },
+  {
+    "event": "runtime_request",
+    "request_id": "eval-42-error-4-119",
+    "path": "/v1/predict",
+    "status": 500,
+    "duration_ms": 0.646,
+    "completed_unix_ms": 1795949979908.8638
+  },
+  {
+    "event": "runtime_request",
+    "request_id": "eval-42-error-4-124",
+    "path": "/v1/predict",
+    "status": 500,
+    "duration_ms": 0.354,
+    "completed_unix_ms": 1795949979942.7786
+  },
+  {
+    "event": "runtime_request",
+    "request_id": "eval-42-error-4-125",
+    "path": "/v1/predict",
+    "status": 500,
+    "duration_ms": 0.646,
+    "completed_unix_ms": 1795949979951.0093
+  },
+  {
+    "event": "runtime_request",
+    "request_id": "eval-42-error-4-132",
+    "path": "/v1/predict",
+    "status": 500,
+    "duration_ms": 0.408,
+    "completed_unix_ms": 1795949979993.258
+  },
+  {
+    "event": "runtime_request",
+    "request_id": "eval-42-error-4-134",
+    "path": "/v1/predict",
+    "status": 500,
+    "duration_ms": 1.832,
+    "completed_unix_ms": 1795949979999.5845
+  },
+  {
+    "event": "runtime_request",
+    "request_id": "eval-42-error-4-139",
+    "path": "/v1/predict",
+    "status": 500,
+    "duration_ms": 0.437,
+    "completed_unix_ms": 1795949980028.3652
+  },
+  {
+    "event": "runtime_request",
+    "request_id": "eval-42-error-4-143",
+    "path": "/v1/predict",
+    "status": 500,
+    "duration_ms": 0.416,
+    "completed_unix_ms": 1795949980053.259
+  },
+  {
+    "event": "runtime_request",
+    "request_id": "eval-42-error-4-154",
+    "path": "/v1/predict",
+    "status": 500,
+    "duration_ms": 0.763,
+    "completed_unix_ms": 1795949980106.2417
+  },
+  {
+    "event": "runtime_request",
+    "request_id": "eval-42-error-4-163",
+    "path": "/v1/predict",
+    "status": 500,
+    "duration_ms": 0.38,
+    "completed_unix_ms": 1795949980170.8755
+  },
+  {
+    "event": "runtime_request",
+    "request_id": "eval-42-error-4-166",
+    "path": "/v1/predict",
+    "status": 500,
+    "duration_ms": 0.54,
+    "completed_unix_ms": 1795949980175.1033
+  },
+  {
+    "event": "runtime_request",
+    "request_id": "eval-42-error-4-174",
+    "path": "/v1/predict",
+    "status": 500,
+    "duration_ms": 0.391,
+    "completed_unix_ms": 1795949980217.157
+  },
+  {
+    "event": "runtime_request",
+    "request_id": "eval-42-error-4-175",
+    "path": "/v1/predict",
+    "status": 500,
+    "duration_ms": 1.149,
+    "completed_unix_ms": 1795949980232.0857
+  },
+  {
+    "event": "runtime_request",
+    "request_id": "eval-42-error-4-179",
+    "path": "/v1/predict",
+    "status": 500,
+    "duration_ms": 0.369,
+    "completed_unix_ms": 1795949980249.3276
+  },
+  {
+    "event": "runtime_request",
+    "request_id": "eval-42-error-4-185",
+    "path": "/v1/predict",
+    "status": 500,
+    "duration_ms": 0.677,
+    "completed_unix_ms": 1795949980277.7979
+  },
+  {
+    "event": "runtime_request",
+    "request_id": "eval-42-error-4-190",
+    "path": "/v1/predict",
+    "status": 500,
+    "duration_ms": 0.419,
+    "completed_unix_ms": 1795949980304.1074
+  },
+  {
+    "event": "runtime_request",
+    "request_id": "eval-42-error-4-205",
+    "path": "/v1/predict",
+    "status": 500,
+    "duration_ms": 0.469,
+    "completed_unix_ms": 1795949980379.459
+  },
+  {
+    "event": "runtime_request",
+    "request_id": "eval-42-error-4-207",
+    "path": "/v1/predict",
+    "status": 500,
+    "duration_ms": 0.576,
+    "completed_unix_ms": 1795949980396.8982
+  },
+  {
+    "event": "runtime_request",
+    "request_id": "eval-42-error-4-208",
+    "path": "/v1/predict",
+    "status": 500,
+    "duration_ms": 0.396,
+    "completed_unix_ms": 1795949980401.046
+  },
+  {
+    "event": "runtime_request",
+    "request_id": "eval-42-error-4-210",
+    "path": "/v1/predict",
+    "status": 500,
+    "duration_ms": 0.441,
+    "completed_unix_ms": 1795949980407.878
+  },
+  {
+    "event": "runtime_request",
+    "request_id": "eval-42-error-4-213",
+    "path": "/v1/predict",
+    "status": 500,
+    "duration_ms": 1.623,
+    "completed_unix_ms": 1795949980434.5513
+  },
+  {
+    "event": "runtime_request",
+    "request_id": "eval-42-error-4-235",
+    "path": "/v1/predict",
+    "status": 500,
+    "duration_ms": 0.404,
+    "completed_unix_ms": 1795949980554.5337
+  },
+  {
+    "event": "runtime_request",
+    "request_id": "eval-42-error-4-237",
+    "path": "/v1/predict",
+    "status": 500,
+    "duration_ms": 0.56,
+    "completed_unix_ms": 1795949980558.109
+  },
+  {
+    "event": "runtime_request",
+    "request_id": "eval-42-error-4-241",
+    "path": "/v1/predict",
+    "status": 500,
+    "duration_ms": 0.712,
+    "completed_unix_ms": 1795949980584.5923
+  },
+  {
+    "event": "runtime_request",
+    "request_id": "eval-42-error-4-248",
+    "path": "/v1/predict",
+    "status": 500,
+    "duration_ms": 1.312,
+    "completed_unix_ms": 1795949980616.2185
+  },
+  {
+    "event": "runtime_request",
+    "request_id": "eval-42-error-4-249",
+    "path": "/v1/predict",
+    "status": 500,
+    "duration_ms": 0.556,
+    "completed_unix_ms": 1795949980620.4666
+  },
+  {
+    "event": "runtime_request",
+    "request_id": "eval-42-error-4-253",
+    "path": "/v1/predict",
+    "status": 500,
+    "duration_ms": 0.436,
+    "completed_unix_ms": 1795949980648.6135
+  },
+  {
+    "event": "runtime_request",
+    "request_id": "eval-42-error-4-267",
+    "path": "/v1/predict",
+    "status": 500,
+    "duration_ms": 0.393,
+    "completed_unix_ms": 1795949980715.4668
+  },
+  {
+    "event": "runtime_request",
+    "request_id": "eval-42-error-4-273",
+    "path": "/v1/predict",
+    "status": 500,
+    "duration_ms": 0.546,
+    "completed_unix_ms": 1795949980746.791
+  },
+  {
+    "event": "runtime_request",
+    "request_id": "eval-42-error-4-278",
+    "path": "/v1/predict",
+    "status": 500,
+    "duration_ms": 0.473,
+    "completed_unix_ms": 1795949980782.5532
+  },
+  {
+    "event": "runtime_request",
+    "request_id": "eval-42-error-4-287",
+    "path": "/v1/predict",
+    "status": 500,
+    "duration_ms": 0.832,
+    "completed_unix_ms": 1795949980826.7668
+  },
+  {
+    "event": "runtime_request",
+    "request_id": "eval-42-error-4-297",
+    "path": "/v1/predict",
+    "status": 500,
+    "duration_ms": 0.591,
+    "completed_unix_ms": 1795949980875.565
+  },
+  {
+    "event": "runtime_request",
+    "request_id": "eval-42-error-4-298",
+    "path": "/v1/predict",
+    "status": 500,
+    "duration_ms": 0.773,
+    "completed_unix_ms": 1795949980883.9153
+  },
+  {
+    "event": "runtime_request",
+    "request_id": "eval-42-error-4-318",
+    "path": "/v1/predict",
+    "status": 500,
+    "duration_ms": 0.914,
+    "completed_unix_ms": 1795949981002.005
+  },
+  {
+    "event": "runtime_request",
+    "request_id": "eval-42-error-4-323",
+    "path": "/v1/predict",
+    "status": 500,
+    "duration_ms": 1.335,
+    "completed_unix_ms": 1795949981026.6965
+  }
+]

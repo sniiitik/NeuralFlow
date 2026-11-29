@@ -1,0 +1,12 @@
+{
+  "registeredSha256": "d21b0541f494b613c1b47764579d1fb5231d78ec2f28d4df185f5d66e7ae5943",
+  "tamperedSha256": "85ae3042905a90bf69618a9ac8532dd97c30912e03f228bf922996a16a56bcc1",
+  "refused": {
+    "code": "artifact_corrupt",
+    "status": 409,
+    "message": "Stored artifact checksum does not match registry metadata."
+  },
+  "readinessStatus": 503,
+  "passed": true,
+  "restoredLoadSucceeded": true
+}

@@ -1,0 +1,9 @@
+{
+  "platform": "darwin",
+  "release": "27.2.0",
+  "arch": "arm64",
+  "cpu": "Apple M3 Pro",
+  "logicalCPUs": 11,
+  "totalMemoryBytes": 19327352832,
+  "note": "Host metadata; Docker resource limits may differ. After this run started, the harness gained streaming log capture, independent verification, provenance recording and report wording improvements. Prediction, deployment, faults and measurement logic were unchanged. Independent verification was executed separately."
+}

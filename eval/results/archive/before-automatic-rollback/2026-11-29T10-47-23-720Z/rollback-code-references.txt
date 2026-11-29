@@ -1,0 +1,13 @@
+scripts/demo-acceptance.mjs:19: await action(canary,'promote');for(let i=0;i<5;i++)await predict('v2');await action(canary,'rollback');for(let i=0;i<5;i++)await predict('v1');evidence.steps.push('canary promote v2 and rollback v1');
+scripts/demo-acceptance.mjs:20: const blue=await create('blue-green',0);await predict('v1');await action(blue,'promote');await predict('v2');await action(blue,'rollback');await predict('v1');evidence.steps.push('blue-green switch and rollback');
+scripts/demo-acceptance.mjs:23: assert.equal(rows.filter(r=>r.status==='success'&&r.versionId===v2.id&&r.prediction).length,10);await action(shadow,'rollback');evidence.steps.push('10 real shadow executions; 10 stable v1 responses');
+src/app/api/deployments/[id]/rollback/route.ts:3:import { finishDeployment } from "@/lib/deployments";
+src/app/api/deployments/[id]/rollback/route.ts:9:    return NextResponse.json({ deployment: await finishDeployment((await params).id, "rollback") });
+src/app/api/deployments/[id]/promote/route.ts:3:import { finishDeployment } from "@/lib/deployments";
+src/app/api/deployments/[id]/promote/route.ts:9:    return NextResponse.json({ deployment: await finishDeployment((await params).id, "promote") });
+src/lib/types.ts:100:  type: "deploy" | "promote" | "rollback" | "model" | "alert";
+src/lib/api-client.ts:65:  rollbackDeployment: (id: string) =>
+src/lib/api-client.ts:66:    request<{ deployment: Deployment }>(`/api/deployments/${id}/rollback`, {
+src/lib/deployments.ts:234:export async function finishDeployment(id: string, action: "promote" | "rollback") {
+src/lib/deployments.ts:242:    if (action === "rollback" && current.status === "rolled_back") return;
+src/lib/deployments.ts:244:    const afterPromotion = action === "rollback" && current.status === "completed" &&

@@ -1,0 +1,5 @@
+{
+  "verifiedAtUTC": "2026-11-29T13:28:55.491Z",
+  "totalRequestRows": 3684,
+  "result": "PASS: raw requests, fault responses, telemetry and reported measurements reconcile"
+}

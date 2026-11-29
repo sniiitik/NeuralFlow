@@ -1,0 +1,4608 @@
+[
+  {
+    "id": "cmx1q8w3e01hyvtvm43l9awub",
+    "requestId": "eval-42-error-3-1",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.012,
+    "gatewayMs": 6.794209000001501,
+    "features": {
+      "petal_width": 1.4,
+      "sepal_width": 3.2,
+      "petal_length": 4.7,
+      "sepal_length": 7
+    },
+    "source": "user",
+    "prediction": "versicolor",
+    "probabilities": {
+      "setosa": 0.019418736575024888,
+      "virginica": 0.3069251333885653,
+      "versicolor": 0.6736561300364098
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.234Z"
+  },
+  {
+    "id": "cmx1q8w3g01i1vtvmktbgfjuf",
+    "requestId": "eval-42-error-3-3",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.01,
+    "gatewayMs": 9.132583000000523,
+    "features": {
+      "petal_width": 0.2,
+      "sepal_width": 3.5,
+      "petal_length": 1.4,
+      "sepal_length": 5.1
+    },
+    "source": "user",
+    "prediction": "setosa",
+    "probabilities": {
+      "setosa": 0.9680978063234739,
+      "virginica": 0.00001661013826402268,
+      "versicolor": 0.03188558353826214
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.236Z"
+  },
+  {
+    "id": "cmx1q8w3g01hzvtvmg2py7vb4",
+    "requestId": "eval-42-error-3-2",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.012,
+    "gatewayMs": 8.716666999998779,
+    "features": {
+      "petal_width": 2.5,
+      "sepal_width": 3.3,
+      "petal_length": 6,
+      "sepal_length": 6.3
+    },
+    "source": "user",
+    "prediction": "virginica",
+    "probabilities": {
+      "setosa": 0.0004353727716446861,
+      "virginica": 0.9771314958390596,
+      "versicolor": 0.02243313138929571
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.236Z"
+  },
+  {
+    "id": "cmx1q8w3g01i0vtvm03z543h1",
+    "requestId": "eval-42-error-3-0",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.007,
+    "gatewayMs": 9.056166999998823,
+    "features": {
+      "petal_width": 0.2,
+      "sepal_width": 3.5,
+      "petal_length": 1.4,
+      "sepal_length": 5.1
+    },
+    "source": "user",
+    "prediction": "setosa",
+    "probabilities": {
+      "setosa": 0.9680978063234739,
+      "virginica": 0.00001661013826402268,
+      "versicolor": 0.03188558353826214
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.236Z"
+  },
+  {
+    "id": "cmx1q8w3x01i2vtvmfxhh55tx",
+    "requestId": "eval-42-error-3-4",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.014,
+    "gatewayMs": 6.634125000000495,
+    "features": {
+      "petal_width": 1.4,
+      "sepal_width": 3.2,
+      "petal_length": 4.7,
+      "sepal_length": 7
+    },
+    "source": "user",
+    "prediction": "versicolor",
+    "probabilities": {
+      "setosa": 0.019418736575024888,
+      "virginica": 0.3069251333885653,
+      "versicolor": 0.6736561300364098
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.253Z"
+  },
+  {
+    "id": "cmx1q8w3z01i3vtvmma3h0lpz",
+    "requestId": "eval-42-error-3-5",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.014,
+    "gatewayMs": 6.965125000000626,
+    "features": {
+      "petal_width": 2.5,
+      "sepal_width": 3.3,
+      "petal_length": 6,
+      "sepal_length": 6.3
+    },
+    "source": "user",
+    "prediction": "virginica",
+    "probabilities": {
+      "setosa": 0.0004353727716446861,
+      "virginica": 0.9771314958390596,
+      "versicolor": 0.02243313138929571
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.255Z"
+  },
+  {
+    "id": "cmx1q8w4001i5vtvmo8x9alnu",
+    "requestId": "eval-42-error-3-6",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.011,
+    "gatewayMs": 7.779167000000598,
+    "features": {
+      "petal_width": 0.2,
+      "sepal_width": 3.5,
+      "petal_length": 1.4,
+      "sepal_length": 5.1
+    },
+    "source": "user",
+    "prediction": "setosa",
+    "probabilities": {
+      "setosa": 0.9680978063234739,
+      "virginica": 0.00001661013826402268,
+      "versicolor": 0.03188558353826214
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.256Z"
+  },
+  {
+    "id": "cmx1q8w4001i4vtvmd8xoy067",
+    "requestId": "eval-42-error-3-7",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.012,
+    "gatewayMs": 7.572833000000173,
+    "features": {
+      "petal_width": 1.4,
+      "sepal_width": 3.2,
+      "petal_length": 4.7,
+      "sepal_length": 7
+    },
+    "source": "user",
+    "prediction": "versicolor",
+    "probabilities": {
+      "setosa": 0.019418736575024888,
+      "virginica": 0.3069251333885653,
+      "versicolor": 0.6736561300364098
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.256Z"
+  },
+  {
+    "id": "cmx1q8w4h01i6vtvmqow4lhl4",
+    "requestId": "eval-42-error-3-8",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.012,
+    "gatewayMs": 6.16820799999914,
+    "features": {
+      "petal_width": 2.5,
+      "sepal_width": 3.3,
+      "petal_length": 6,
+      "sepal_length": 6.3
+    },
+    "source": "user",
+    "prediction": "virginica",
+    "probabilities": {
+      "setosa": 0.0004353727716446861,
+      "virginica": 0.9771314958390596,
+      "versicolor": 0.02243313138929571
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.273Z"
+  },
+  {
+    "id": "cmx1q8w4i01i7vtvmu11opfkn",
+    "requestId": "eval-42-error-3-10",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.014,
+    "gatewayMs": 5.563999999998487,
+    "features": {
+      "petal_width": 1.4,
+      "sepal_width": 3.2,
+      "petal_length": 4.7,
+      "sepal_length": 7
+    },
+    "source": "user",
+    "prediction": "versicolor",
+    "probabilities": {
+      "setosa": 0.019418736575024888,
+      "virginica": 0.3069251333885653,
+      "versicolor": 0.6736561300364098
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.274Z"
+  },
+  {
+    "id": "cmx1q8w4k01i9vtvm629pilgc",
+    "requestId": "eval-42-error-3-9",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qx30007vtvmiu44m6vg",
+    "slot": "green",
+    "role": "candidate",
+    "status": "failed",
+    "inferenceMs": null,
+    "gatewayMs": 8.839583000000857,
+    "features": {
+      "petal_width": 0.2,
+      "sepal_width": 3.5,
+      "petal_length": 1.4,
+      "sepal_length": 5.1
+    },
+    "source": "user",
+    "prediction": null,
+    "probabilities": null,
+    "errorCode": "runtime_rejected",
+    "createdAt": "2026-11-29T10:59:38.276Z"
+  },
+  {
+    "id": "cmx1q8w4k01i8vtvmfitww0ao",
+    "requestId": "eval-42-error-3-11",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.017,
+    "gatewayMs": 7.951750000000175,
+    "features": {
+      "petal_width": 2.5,
+      "sepal_width": 3.3,
+      "petal_length": 6,
+      "sepal_length": 6.3
+    },
+    "source": "user",
+    "prediction": "virginica",
+    "probabilities": {
+      "setosa": 0.0004353727716446861,
+      "virginica": 0.9771314958390596,
+      "versicolor": 0.02243313138929571
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.276Z"
+  },
+  {
+    "id": "cmx1q8w4q01iavtvmct6uarcn",
+    "requestId": "eval-42-error-3-9",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.011,
+    "gatewayMs": 14.702708000000712,
+    "features": {
+      "petal_width": 0.2,
+      "sepal_width": 3.5,
+      "petal_length": 1.4,
+      "sepal_length": 5.1
+    },
+    "source": "user",
+    "prediction": "setosa",
+    "probabilities": {
+      "setosa": 0.9680978063234739,
+      "virginica": 0.00001661013826402268,
+      "versicolor": 0.03188558353826214
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.282Z"
+  },
+  {
+    "id": "cmx1q8w5201ibvtvmk1pwjl0n",
+    "requestId": "eval-42-error-3-13",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.018,
+    "gatewayMs": 6.698250000001281,
+    "features": {
+      "petal_width": 1.4,
+      "sepal_width": 3.2,
+      "petal_length": 4.7,
+      "sepal_length": 7
+    },
+    "source": "user",
+    "prediction": "versicolor",
+    "probabilities": {
+      "setosa": 0.019418736575024888,
+      "virginica": 0.3069251333885653,
+      "versicolor": 0.6736561300364098
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.294Z"
+  },
+  {
+    "id": "cmx1q8w5201icvtvmqe4k402t",
+    "requestId": "eval-42-error-3-12",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.011,
+    "gatewayMs": 7.012042000000292,
+    "features": {
+      "petal_width": 0.2,
+      "sepal_width": 3.5,
+      "petal_length": 1.4,
+      "sepal_length": 5.1
+    },
+    "source": "user",
+    "prediction": "setosa",
+    "probabilities": {
+      "setosa": 0.9680978063234739,
+      "virginica": 0.00001661013826402268,
+      "versicolor": 0.03188558353826214
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.294Z"
+  },
+  {
+    "id": "cmx1q8w5201idvtvm0fp1iby9",
+    "requestId": "eval-42-error-3-14",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.012,
+    "gatewayMs": 6.202083999998649,
+    "features": {
+      "petal_width": 2.5,
+      "sepal_width": 3.3,
+      "petal_length": 6,
+      "sepal_length": 6.3
+    },
+    "source": "user",
+    "prediction": "virginica",
+    "probabilities": {
+      "setosa": 0.0004353727716446861,
+      "virginica": 0.9771314958390596,
+      "versicolor": 0.02243313138929571
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.294Z"
+  },
+  {
+    "id": "cmx1q8w5801ievtvmta4w2hcq",
+    "requestId": "eval-42-error-3-15",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.012,
+    "gatewayMs": 6.168542000001253,
+    "features": {
+      "petal_width": 0.2,
+      "sepal_width": 3.5,
+      "petal_length": 1.4,
+      "sepal_length": 5.1
+    },
+    "source": "user",
+    "prediction": "setosa",
+    "probabilities": {
+      "setosa": 0.9680978063234739,
+      "virginica": 0.00001661013826402268,
+      "versicolor": 0.03188558353826214
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.300Z"
+  },
+  {
+    "id": "cmx1q8w5m01ifvtvmb4pv63vj",
+    "requestId": "eval-42-error-3-16",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qx30007vtvmiu44m6vg",
+    "slot": "green",
+    "role": "candidate",
+    "status": "failed",
+    "inferenceMs": null,
+    "gatewayMs": 7.271875000000364,
+    "features": {
+      "petal_width": 1.4,
+      "sepal_width": 3.2,
+      "petal_length": 4.7,
+      "sepal_length": 7
+    },
+    "source": "user",
+    "prediction": null,
+    "probabilities": null,
+    "errorCode": "runtime_rejected",
+    "createdAt": "2026-11-29T10:59:38.314Z"
+  },
+  {
+    "id": "cmx1q8w5n01igvtvmvb81b29s",
+    "requestId": "eval-42-error-3-17",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.014,
+    "gatewayMs": 9.030833000000712,
+    "features": {
+      "petal_width": 2.5,
+      "sepal_width": 3.3,
+      "petal_length": 6,
+      "sepal_length": 6.3
+    },
+    "source": "user",
+    "prediction": "virginica",
+    "probabilities": {
+      "setosa": 0.0004353727716446861,
+      "virginica": 0.9771314958390596,
+      "versicolor": 0.02243313138929571
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.315Z"
+  },
+  {
+    "id": "cmx1q8w5o01ihvtvmqk0a2w97",
+    "requestId": "eval-42-error-3-18",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.007,
+    "gatewayMs": 9.148208000000523,
+    "features": {
+      "petal_width": 0.2,
+      "sepal_width": 3.5,
+      "petal_length": 1.4,
+      "sepal_length": 5.1
+    },
+    "source": "user",
+    "prediction": "setosa",
+    "probabilities": {
+      "setosa": 0.9680978063234739,
+      "virginica": 0.00001661013826402268,
+      "versicolor": 0.03188558353826214
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.316Z"
+  },
+  {
+    "id": "cmx1q8w5s01iivtvmf1ge77fm",
+    "requestId": "eval-42-error-3-19",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.013,
+    "gatewayMs": 7.165666999999303,
+    "features": {
+      "petal_width": 1.4,
+      "sepal_width": 3.2,
+      "petal_length": 4.7,
+      "sepal_length": 7
+    },
+    "source": "user",
+    "prediction": "versicolor",
+    "probabilities": {
+      "setosa": 0.019418736575024888,
+      "virginica": 0.3069251333885653,
+      "versicolor": 0.6736561300364098
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.320Z"
+  },
+  {
+    "id": "cmx1q8w5s01ijvtvmyxlawv3e",
+    "requestId": "eval-42-error-3-16",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.012,
+    "gatewayMs": 13.527040999999372,
+    "features": {
+      "petal_width": 1.4,
+      "sepal_width": 3.2,
+      "petal_length": 4.7,
+      "sepal_length": 7
+    },
+    "source": "user",
+    "prediction": "versicolor",
+    "probabilities": {
+      "setosa": 0.019418736575024888,
+      "virginica": 0.3069251333885653,
+      "versicolor": 0.6736561300364098
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.320Z"
+  },
+  {
+    "id": "cmx1q8w6701ikvtvm5y2rj1em",
+    "requestId": "eval-42-error-3-21",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qx30007vtvmiu44m6vg",
+    "slot": "green",
+    "role": "candidate",
+    "status": "failed",
+    "inferenceMs": null,
+    "gatewayMs": 6.311417000000802,
+    "features": {
+      "petal_width": 0.2,
+      "sepal_width": 3.5,
+      "petal_length": 1.4,
+      "sepal_length": 5.1
+    },
+    "source": "user",
+    "prediction": null,
+    "probabilities": null,
+    "errorCode": "runtime_rejected",
+    "createdAt": "2026-11-29T10:59:38.335Z"
+  },
+  {
+    "id": "cmx1q8w6a01ilvtvmejsstzks",
+    "requestId": "eval-42-error-3-20",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qx30007vtvmiu44m6vg",
+    "slot": "green",
+    "role": "candidate",
+    "status": "failed",
+    "inferenceMs": null,
+    "gatewayMs": 9.432749999999942,
+    "features": {
+      "petal_width": 2.5,
+      "sepal_width": 3.3,
+      "petal_length": 6,
+      "sepal_length": 6.3
+    },
+    "source": "user",
+    "prediction": null,
+    "probabilities": null,
+    "errorCode": "runtime_rejected",
+    "createdAt": "2026-11-29T10:59:38.338Z"
+  },
+  {
+    "id": "cmx1q8w6e01invtvmm4lwtktq",
+    "requestId": "eval-42-error-3-22",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.01,
+    "gatewayMs": 10.10450000000128,
+    "features": {
+      "petal_width": 1.4,
+      "sepal_width": 3.2,
+      "petal_length": 4.7,
+      "sepal_length": 7
+    },
+    "source": "user",
+    "prediction": "versicolor",
+    "probabilities": {
+      "setosa": 0.019418736575024888,
+      "virginica": 0.3069251333885653,
+      "versicolor": 0.6736561300364098
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.342Z"
+  },
+  {
+    "id": "cmx1q8w6e01imvtvmnhg1i81p",
+    "requestId": "eval-42-error-3-23",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.013,
+    "gatewayMs": 9.74579199999971,
+    "features": {
+      "petal_width": 2.5,
+      "sepal_width": 3.3,
+      "petal_length": 6,
+      "sepal_length": 6.3
+    },
+    "source": "user",
+    "prediction": "virginica",
+    "probabilities": {
+      "setosa": 0.0004353727716446861,
+      "virginica": 0.9771314958390596,
+      "versicolor": 0.02243313138929571
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.342Z"
+  },
+  {
+    "id": "cmx1q8w6f01iovtvmuxu3c8ae",
+    "requestId": "eval-42-error-3-21",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.012,
+    "gatewayMs": 14.37616700000035,
+    "features": {
+      "petal_width": 0.2,
+      "sepal_width": 3.5,
+      "petal_length": 1.4,
+      "sepal_length": 5.1
+    },
+    "source": "user",
+    "prediction": "setosa",
+    "probabilities": {
+      "setosa": 0.9680978063234739,
+      "virginica": 0.00001661013826402268,
+      "versicolor": 0.03188558353826214
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.343Z"
+  },
+  {
+    "id": "cmx1q8w6i01ipvtvmg9gt7gsz",
+    "requestId": "eval-42-error-3-20",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.016,
+    "gatewayMs": 16.730124999998225,
+    "features": {
+      "petal_width": 2.5,
+      "sepal_width": 3.3,
+      "petal_length": 6,
+      "sepal_length": 6.3
+    },
+    "source": "user",
+    "prediction": "virginica",
+    "probabilities": {
+      "setosa": 0.0004353727716446861,
+      "virginica": 0.9771314958390596,
+      "versicolor": 0.02243313138929571
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.346Z"
+  },
+  {
+    "id": "cmx1q8w6y01iqvtvmyifty8yi",
+    "requestId": "eval-42-error-3-24",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.013,
+    "gatewayMs": 6.47466600000007,
+    "features": {
+      "petal_width": 0.2,
+      "sepal_width": 3.5,
+      "petal_length": 1.4,
+      "sepal_length": 5.1
+    },
+    "source": "user",
+    "prediction": "setosa",
+    "probabilities": {
+      "setosa": 0.9680978063234739,
+      "virginica": 0.00001661013826402268,
+      "versicolor": 0.03188558353826214
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.362Z"
+  },
+  {
+    "id": "cmx1q8w6y01irvtvmo0otgbee",
+    "requestId": "eval-42-error-3-25",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.011,
+    "gatewayMs": 6.54216599999927,
+    "features": {
+      "petal_width": 1.4,
+      "sepal_width": 3.2,
+      "petal_length": 4.7,
+      "sepal_length": 7
+    },
+    "source": "user",
+    "prediction": "versicolor",
+    "probabilities": {
+      "setosa": 0.019418736575024888,
+      "virginica": 0.3069251333885653,
+      "versicolor": 0.6736561300364098
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.362Z"
+  },
+  {
+    "id": "cmx1q8w6z01isvtvm9vg8dz01",
+    "requestId": "eval-42-error-3-26",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.011,
+    "gatewayMs": 6.516916000000492,
+    "features": {
+      "petal_width": 2.5,
+      "sepal_width": 3.3,
+      "petal_length": 6,
+      "sepal_length": 6.3
+    },
+    "source": "user",
+    "prediction": "virginica",
+    "probabilities": {
+      "setosa": 0.0004353727716446861,
+      "virginica": 0.9771314958390596,
+      "versicolor": 0.02243313138929571
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.363Z"
+  },
+  {
+    "id": "cmx1q8w7101itvtvmps1ld0kt",
+    "requestId": "eval-42-error-3-27",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.011,
+    "gatewayMs": 7.362750000000233,
+    "features": {
+      "petal_width": 0.2,
+      "sepal_width": 3.5,
+      "petal_length": 1.4,
+      "sepal_length": 5.1
+    },
+    "source": "user",
+    "prediction": "setosa",
+    "probabilities": {
+      "setosa": 0.9680978063234739,
+      "virginica": 0.00001661013826402268,
+      "versicolor": 0.03188558353826214
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.365Z"
+  },
+  {
+    "id": "cmx1q8w7g01iuvtvmr9mpom9g",
+    "requestId": "eval-42-error-3-29",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.012,
+    "gatewayMs": 5.501916000001074,
+    "features": {
+      "petal_width": 2.5,
+      "sepal_width": 3.3,
+      "petal_length": 6,
+      "sepal_length": 6.3
+    },
+    "source": "user",
+    "prediction": "virginica",
+    "probabilities": {
+      "setosa": 0.0004353727716446861,
+      "virginica": 0.9771314958390596,
+      "versicolor": 0.02243313138929571
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.380Z"
+  },
+  {
+    "id": "cmx1q8w7h01ivvtvmlogutkjm",
+    "requestId": "eval-42-error-3-28",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.01,
+    "gatewayMs": 5.883499999999913,
+    "features": {
+      "petal_width": 1.4,
+      "sepal_width": 3.2,
+      "petal_length": 4.7,
+      "sepal_length": 7
+    },
+    "source": "user",
+    "prediction": "versicolor",
+    "probabilities": {
+      "setosa": 0.019418736575024888,
+      "virginica": 0.3069251333885653,
+      "versicolor": 0.6736561300364098
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.381Z"
+  },
+  {
+    "id": "cmx1q8w7i01ixvtvmaeagodn7",
+    "requestId": "eval-42-error-3-31",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.011,
+    "gatewayMs": 5.615750000000844,
+    "features": {
+      "petal_width": 1.4,
+      "sepal_width": 3.2,
+      "petal_length": 4.7,
+      "sepal_length": 7
+    },
+    "source": "user",
+    "prediction": "versicolor",
+    "probabilities": {
+      "setosa": 0.019418736575024888,
+      "virginica": 0.3069251333885653,
+      "versicolor": 0.6736561300364098
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.382Z"
+  },
+  {
+    "id": "cmx1q8w7i01iwvtvm29kjvl9x",
+    "requestId": "eval-42-error-3-30",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.01,
+    "gatewayMs": 5.678583999999319,
+    "features": {
+      "petal_width": 0.2,
+      "sepal_width": 3.5,
+      "petal_length": 1.4,
+      "sepal_length": 5.1
+    },
+    "source": "user",
+    "prediction": "setosa",
+    "probabilities": {
+      "setosa": 0.9680978063234739,
+      "virginica": 0.00001661013826402268,
+      "versicolor": 0.03188558353826214
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.382Z"
+  },
+  {
+    "id": "cmx1q8w8301izvtvmtln6zcap",
+    "requestId": "eval-42-error-3-32",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.012,
+    "gatewayMs": 9.475124999999025,
+    "features": {
+      "petal_width": 2.5,
+      "sepal_width": 3.3,
+      "petal_length": 6,
+      "sepal_length": 6.3
+    },
+    "source": "user",
+    "prediction": "virginica",
+    "probabilities": {
+      "setosa": 0.0004353727716446861,
+      "virginica": 0.9771314958390596,
+      "versicolor": 0.02243313138929571
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.403Z"
+  },
+  {
+    "id": "cmx1q8w8301j1vtvmpbqw0abl",
+    "requestId": "eval-42-error-3-34",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.009,
+    "gatewayMs": 9.450249999999869,
+    "features": {
+      "petal_width": 1.4,
+      "sepal_width": 3.2,
+      "petal_length": 4.7,
+      "sepal_length": 7
+    },
+    "source": "user",
+    "prediction": "versicolor",
+    "probabilities": {
+      "setosa": 0.019418736575024888,
+      "virginica": 0.3069251333885653,
+      "versicolor": 0.6736561300364098
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.403Z"
+  },
+  {
+    "id": "cmx1q8w8301iyvtvmyak3mbnt",
+    "requestId": "eval-42-error-3-35",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.015,
+    "gatewayMs": 8.677000000001499,
+    "features": {
+      "petal_width": 2.5,
+      "sepal_width": 3.3,
+      "petal_length": 6,
+      "sepal_length": 6.3
+    },
+    "source": "user",
+    "prediction": "virginica",
+    "probabilities": {
+      "setosa": 0.0004353727716446861,
+      "virginica": 0.9771314958390596,
+      "versicolor": 0.02243313138929571
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.403Z"
+  },
+  {
+    "id": "cmx1q8w8301j0vtvm85gv1ngw",
+    "requestId": "eval-42-error-3-33",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.013,
+    "gatewayMs": 9.434957999999824,
+    "features": {
+      "petal_width": 0.2,
+      "sepal_width": 3.5,
+      "petal_length": 1.4,
+      "sepal_length": 5.1
+    },
+    "source": "user",
+    "prediction": "setosa",
+    "probabilities": {
+      "setosa": 0.9680978063234739,
+      "virginica": 0.00001661013826402268,
+      "versicolor": 0.03188558353826214
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.403Z"
+  },
+  {
+    "id": "cmx1q8w8r01j2vtvm3f7egt4c",
+    "requestId": "eval-42-error-3-39",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qx30007vtvmiu44m6vg",
+    "slot": "green",
+    "role": "candidate",
+    "status": "failed",
+    "inferenceMs": null,
+    "gatewayMs": 7.904749999999694,
+    "features": {
+      "petal_width": 0.2,
+      "sepal_width": 3.5,
+      "petal_length": 1.4,
+      "sepal_length": 5.1
+    },
+    "source": "user",
+    "prediction": null,
+    "probabilities": null,
+    "errorCode": "runtime_rejected",
+    "createdAt": "2026-11-29T10:59:38.427Z"
+  },
+  {
+    "id": "cmx1q8w8u01j3vtvmwl74fnqs",
+    "requestId": "eval-42-error-3-38",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.029,
+    "gatewayMs": 11.014916999998604,
+    "features": {
+      "petal_width": 2.5,
+      "sepal_width": 3.3,
+      "petal_length": 6,
+      "sepal_length": 6.3
+    },
+    "source": "user",
+    "prediction": "virginica",
+    "probabilities": {
+      "setosa": 0.0004353727716446861,
+      "virginica": 0.9771314958390596,
+      "versicolor": 0.02243313138929571
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.430Z"
+  },
+  {
+    "id": "cmx1q8w8v01j5vtvmsoo3qjjq",
+    "requestId": "eval-42-error-3-37",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.013,
+    "gatewayMs": 12.42779100000007,
+    "features": {
+      "petal_width": 1.4,
+      "sepal_width": 3.2,
+      "petal_length": 4.7,
+      "sepal_length": 7
+    },
+    "source": "user",
+    "prediction": "versicolor",
+    "probabilities": {
+      "setosa": 0.019418736575024888,
+      "virginica": 0.3069251333885653,
+      "versicolor": 0.6736561300364098
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.431Z"
+  },
+  {
+    "id": "cmx1q8w8v01j4vtvms2fsttjo",
+    "requestId": "eval-42-error-3-36",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.011,
+    "gatewayMs": 12.348250000000917,
+    "features": {
+      "petal_width": 0.2,
+      "sepal_width": 3.5,
+      "petal_length": 1.4,
+      "sepal_length": 5.1
+    },
+    "source": "user",
+    "prediction": "setosa",
+    "probabilities": {
+      "setosa": 0.9680978063234739,
+      "virginica": 0.00001661013826402268,
+      "versicolor": 0.03188558353826214
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.431Z"
+  },
+  {
+    "id": "cmx1q8w8z01j6vtvmkqh67t4m",
+    "requestId": "eval-42-error-3-39",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.012,
+    "gatewayMs": 15.844499999999243,
+    "features": {
+      "petal_width": 0.2,
+      "sepal_width": 3.5,
+      "petal_length": 1.4,
+      "sepal_length": 5.1
+    },
+    "source": "user",
+    "prediction": "setosa",
+    "probabilities": {
+      "setosa": 0.9680978063234739,
+      "virginica": 0.00001661013826402268,
+      "versicolor": 0.03188558353826214
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.435Z"
+  },
+  {
+    "id": "cmx1q8w9f01j7vtvmm23rtgz6",
+    "requestId": "eval-42-error-3-41",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.013,
+    "gatewayMs": 7.273790999999619,
+    "features": {
+      "petal_width": 2.5,
+      "sepal_width": 3.3,
+      "petal_length": 6,
+      "sepal_length": 6.3
+    },
+    "source": "user",
+    "prediction": "virginica",
+    "probabilities": {
+      "setosa": 0.0004353727716446861,
+      "virginica": 0.9771314958390596,
+      "versicolor": 0.02243313138929571
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.451Z"
+  },
+  {
+    "id": "cmx1q8w9g01j8vtvmx063j4kb",
+    "requestId": "eval-42-error-3-40",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.009,
+    "gatewayMs": 7.786416000000827,
+    "features": {
+      "petal_width": 1.4,
+      "sepal_width": 3.2,
+      "petal_length": 4.7,
+      "sepal_length": 7
+    },
+    "source": "user",
+    "prediction": "versicolor",
+    "probabilities": {
+      "setosa": 0.019418736575024888,
+      "virginica": 0.3069251333885653,
+      "versicolor": 0.6736561300364098
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.452Z"
+  },
+  {
+    "id": "cmx1q8w9h01j9vtvmhqqf6el8",
+    "requestId": "eval-42-error-3-42",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.011,
+    "gatewayMs": 9.173250000001644,
+    "features": {
+      "petal_width": 0.2,
+      "sepal_width": 3.5,
+      "petal_length": 1.4,
+      "sepal_length": 5.1
+    },
+    "source": "user",
+    "prediction": "setosa",
+    "probabilities": {
+      "setosa": 0.9680978063234739,
+      "virginica": 0.00001661013826402268,
+      "versicolor": 0.03188558353826214
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.453Z"
+  },
+  {
+    "id": "cmx1q8w9k01javtvmymw4f4g0",
+    "requestId": "eval-42-error-3-43",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qx30007vtvmiu44m6vg",
+    "slot": "green",
+    "role": "candidate",
+    "status": "failed",
+    "inferenceMs": null,
+    "gatewayMs": 8.362332999999126,
+    "features": {
+      "petal_width": 1.4,
+      "sepal_width": 3.2,
+      "petal_length": 4.7,
+      "sepal_length": 7
+    },
+    "source": "user",
+    "prediction": null,
+    "probabilities": null,
+    "errorCode": "runtime_rejected",
+    "createdAt": "2026-11-29T10:59:38.456Z"
+  },
+  {
+    "id": "cmx1q8w9q01jbvtvmr8ldgqaf",
+    "requestId": "eval-42-error-3-43",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.013,
+    "gatewayMs": 14.345374999998967,
+    "features": {
+      "petal_width": 1.4,
+      "sepal_width": 3.2,
+      "petal_length": 4.7,
+      "sepal_length": 7
+    },
+    "source": "user",
+    "prediction": "versicolor",
+    "probabilities": {
+      "setosa": 0.019418736575024888,
+      "virginica": 0.3069251333885653,
+      "versicolor": 0.6736561300364098
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.462Z"
+  },
+  {
+    "id": "cmx1q8w9z01jcvtvm46vm3uru",
+    "requestId": "eval-42-error-3-44",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.013,
+    "gatewayMs": 5.6738750000004075,
+    "features": {
+      "petal_width": 2.5,
+      "sepal_width": 3.3,
+      "petal_length": 6,
+      "sepal_length": 6.3
+    },
+    "source": "user",
+    "prediction": "virginica",
+    "probabilities": {
+      "setosa": 0.0004353727716446861,
+      "virginica": 0.9771314958390596,
+      "versicolor": 0.02243313138929571
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.471Z"
+  },
+  {
+    "id": "cmx1q8wa001jdvtvmn8yhq172",
+    "requestId": "eval-42-error-3-45",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.011,
+    "gatewayMs": 6.048000000000684,
+    "features": {
+      "petal_width": 0.2,
+      "sepal_width": 3.5,
+      "petal_length": 1.4,
+      "sepal_length": 5.1
+    },
+    "source": "user",
+    "prediction": "setosa",
+    "probabilities": {
+      "setosa": 0.9680978063234739,
+      "virginica": 0.00001661013826402268,
+      "versicolor": 0.03188558353826214
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.472Z"
+  },
+  {
+    "id": "cmx1q8wa001jevtvmt3qlsldd",
+    "requestId": "eval-42-error-3-46",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.014,
+    "gatewayMs": 5.448999999998705,
+    "features": {
+      "petal_width": 1.4,
+      "sepal_width": 3.2,
+      "petal_length": 4.7,
+      "sepal_length": 7
+    },
+    "source": "user",
+    "prediction": "versicolor",
+    "probabilities": {
+      "setosa": 0.019418736575024888,
+      "virginica": 0.3069251333885653,
+      "versicolor": 0.6736561300364098
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.472Z"
+  },
+  {
+    "id": "cmx1q8wa801jfvtvmdx3jx19l",
+    "requestId": "eval-42-error-3-47",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.011,
+    "gatewayMs": 5.315582999999606,
+    "features": {
+      "petal_width": 2.5,
+      "sepal_width": 3.3,
+      "petal_length": 6,
+      "sepal_length": 6.3
+    },
+    "source": "user",
+    "prediction": "virginica",
+    "probabilities": {
+      "setosa": 0.0004353727716446861,
+      "virginica": 0.9771314958390596,
+      "versicolor": 0.02243313138929571
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.480Z"
+  },
+  {
+    "id": "cmx1q8wai01jgvtvm8nnqu5b3",
+    "requestId": "eval-42-error-3-48",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.01,
+    "gatewayMs": 5.774290999999721,
+    "features": {
+      "petal_width": 0.2,
+      "sepal_width": 3.5,
+      "petal_length": 1.4,
+      "sepal_length": 5.1
+    },
+    "source": "user",
+    "prediction": "setosa",
+    "probabilities": {
+      "setosa": 0.9680978063234739,
+      "virginica": 0.00001661013826402268,
+      "versicolor": 0.03188558353826214
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.490Z"
+  },
+  {
+    "id": "cmx1q8waj01jhvtvmfhvfgixd",
+    "requestId": "eval-42-error-3-49",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.01,
+    "gatewayMs": 6.278832999998485,
+    "features": {
+      "petal_width": 1.4,
+      "sepal_width": 3.2,
+      "petal_length": 4.7,
+      "sepal_length": 7
+    },
+    "source": "user",
+    "prediction": "versicolor",
+    "probabilities": {
+      "setosa": 0.019418736575024888,
+      "virginica": 0.3069251333885653,
+      "versicolor": 0.6736561300364098
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.491Z"
+  },
+  {
+    "id": "cmx1q8wak01jivtvmiif5pf7s",
+    "requestId": "eval-42-error-3-50",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.008,
+    "gatewayMs": 6.383040999999139,
+    "features": {
+      "petal_width": 2.5,
+      "sepal_width": 3.3,
+      "petal_length": 6,
+      "sepal_length": 6.3
+    },
+    "source": "user",
+    "prediction": "virginica",
+    "probabilities": {
+      "setosa": 0.0004353727716446861,
+      "virginica": 0.9771314958390596,
+      "versicolor": 0.02243313138929571
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.492Z"
+  },
+  {
+    "id": "cmx1q8waq01jjvtvmgany4cz1",
+    "requestId": "eval-42-error-3-51",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qx30007vtvmiu44m6vg",
+    "slot": "green",
+    "role": "candidate",
+    "status": "failed",
+    "inferenceMs": null,
+    "gatewayMs": 5.996875000000728,
+    "features": {
+      "petal_width": 0.2,
+      "sepal_width": 3.5,
+      "petal_length": 1.4,
+      "sepal_length": 5.1
+    },
+    "source": "user",
+    "prediction": null,
+    "probabilities": null,
+    "errorCode": "runtime_rejected",
+    "createdAt": "2026-11-29T10:59:38.498Z"
+  },
+  {
+    "id": "cmx1q8wax01jkvtvmkboysl3k",
+    "requestId": "eval-42-error-3-51",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.016,
+    "gatewayMs": 12.953041000000667,
+    "features": {
+      "petal_width": 0.2,
+      "sepal_width": 3.5,
+      "petal_length": 1.4,
+      "sepal_length": 5.1
+    },
+    "source": "user",
+    "prediction": "setosa",
+    "probabilities": {
+      "setosa": 0.9680978063234739,
+      "virginica": 0.00001661013826402268,
+      "versicolor": 0.03188558353826214
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.505Z"
+  },
+  {
+    "id": "cmx1q8wb401jlvtvm6oan5crx",
+    "requestId": "eval-42-error-3-54",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qx30007vtvmiu44m6vg",
+    "slot": "green",
+    "role": "candidate",
+    "status": "failed",
+    "inferenceMs": null,
+    "gatewayMs": 7.667708000000857,
+    "features": {
+      "petal_width": 0.2,
+      "sepal_width": 3.5,
+      "petal_length": 1.4,
+      "sepal_length": 5.1
+    },
+    "source": "user",
+    "prediction": null,
+    "probabilities": null,
+    "errorCode": "runtime_rejected",
+    "createdAt": "2026-11-29T10:59:38.512Z"
+  },
+  {
+    "id": "cmx1q8wb501jmvtvmr5zka0q2",
+    "requestId": "eval-42-error-3-53",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.014,
+    "gatewayMs": 9.540374999998676,
+    "features": {
+      "petal_width": 2.5,
+      "sepal_width": 3.3,
+      "petal_length": 6,
+      "sepal_length": 6.3
+    },
+    "source": "user",
+    "prediction": "virginica",
+    "probabilities": {
+      "setosa": 0.0004353727716446861,
+      "virginica": 0.9771314958390596,
+      "versicolor": 0.02243313138929571
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.513Z"
+  },
+  {
+    "id": "cmx1q8wb601jnvtvmz1ryu9hg",
+    "requestId": "eval-42-error-3-52",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.011,
+    "gatewayMs": 9.997957999999926,
+    "features": {
+      "petal_width": 1.4,
+      "sepal_width": 3.2,
+      "petal_length": 4.7,
+      "sepal_length": 7
+    },
+    "source": "user",
+    "prediction": "versicolor",
+    "probabilities": {
+      "setosa": 0.019418736575024888,
+      "virginica": 0.3069251333885653,
+      "versicolor": 0.6736561300364098
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.514Z"
+  },
+  {
+    "id": "cmx1q8wba01jovtvm7wvgctbt",
+    "requestId": "eval-42-error-3-54",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.01,
+    "gatewayMs": 13.5609170000007,
+    "features": {
+      "petal_width": 0.2,
+      "sepal_width": 3.5,
+      "petal_length": 1.4,
+      "sepal_length": 5.1
+    },
+    "source": "user",
+    "prediction": "setosa",
+    "probabilities": {
+      "setosa": 0.9680978063234739,
+      "virginica": 0.00001661013826402268,
+      "versicolor": 0.03188558353826214
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.518Z"
+  },
+  {
+    "id": "cmx1q8wbf01jpvtvm4ph9wwyo",
+    "requestId": "eval-42-error-3-55",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.011,
+    "gatewayMs": 5.374583000000712,
+    "features": {
+      "petal_width": 1.4,
+      "sepal_width": 3.2,
+      "petal_length": 4.7,
+      "sepal_length": 7
+    },
+    "source": "user",
+    "prediction": "versicolor",
+    "probabilities": {
+      "setosa": 0.019418736575024888,
+      "virginica": 0.3069251333885653,
+      "versicolor": 0.6736561300364098
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.523Z"
+  },
+  {
+    "id": "cmx1q8wbq01jqvtvmqepm92nq",
+    "requestId": "eval-42-error-3-57",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.014,
+    "gatewayMs": 7.808915999999954,
+    "features": {
+      "petal_width": 0.2,
+      "sepal_width": 3.5,
+      "petal_length": 1.4,
+      "sepal_length": 5.1
+    },
+    "source": "user",
+    "prediction": "setosa",
+    "probabilities": {
+      "setosa": 0.9680978063234739,
+      "virginica": 0.00001661013826402268,
+      "versicolor": 0.03188558353826214
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.534Z"
+  },
+  {
+    "id": "cmx1q8wbr01jrvtvmgh51efu6",
+    "requestId": "eval-42-error-3-56",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qx30007vtvmiu44m6vg",
+    "slot": "green",
+    "role": "candidate",
+    "status": "failed",
+    "inferenceMs": null,
+    "gatewayMs": 9.470459000000119,
+    "features": {
+      "petal_width": 2.5,
+      "sepal_width": 3.3,
+      "petal_length": 6,
+      "sepal_length": 6.3
+    },
+    "source": "user",
+    "prediction": null,
+    "probabilities": null,
+    "errorCode": "runtime_rejected",
+    "createdAt": "2026-11-29T10:59:38.535Z"
+  },
+  {
+    "id": "cmx1q8wbu01jsvtvml91vxirc",
+    "requestId": "eval-42-error-3-58",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.014,
+    "gatewayMs": 7.712625000000116,
+    "features": {
+      "petal_width": 1.4,
+      "sepal_width": 3.2,
+      "petal_length": 4.7,
+      "sepal_length": 7
+    },
+    "source": "user",
+    "prediction": "versicolor",
+    "probabilities": {
+      "setosa": 0.019418736575024888,
+      "virginica": 0.3069251333885653,
+      "versicolor": 0.6736561300364098
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.538Z"
+  },
+  {
+    "id": "cmx1q8wbx01juvtvma6db286p",
+    "requestId": "eval-42-error-3-56",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.01,
+    "gatewayMs": 15.30975000000035,
+    "features": {
+      "petal_width": 2.5,
+      "sepal_width": 3.3,
+      "petal_length": 6,
+      "sepal_length": 6.3
+    },
+    "source": "user",
+    "prediction": "virginica",
+    "probabilities": {
+      "setosa": 0.0004353727716446861,
+      "virginica": 0.9771314958390596,
+      "versicolor": 0.02243313138929571
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.541Z"
+  },
+  {
+    "id": "cmx1q8wbx01jtvtvmngj9dpqv",
+    "requestId": "eval-42-error-3-59",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.013,
+    "gatewayMs": 5.980416999998852,
+    "features": {
+      "petal_width": 2.5,
+      "sepal_width": 3.3,
+      "petal_length": 6,
+      "sepal_length": 6.3
+    },
+    "source": "user",
+    "prediction": "virginica",
+    "probabilities": {
+      "setosa": 0.0004353727716446861,
+      "virginica": 0.9771314958390596,
+      "versicolor": 0.02243313138929571
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.541Z"
+  },
+  {
+    "id": "cmx1q8wc901jvvtvm6jj2phnc",
+    "requestId": "eval-42-error-3-60",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qx30007vtvmiu44m6vg",
+    "slot": "green",
+    "role": "candidate",
+    "status": "failed",
+    "inferenceMs": null,
+    "gatewayMs": 5.803458999998838,
+    "features": {
+      "petal_width": 0.2,
+      "sepal_width": 3.5,
+      "petal_length": 1.4,
+      "sepal_length": 5.1
+    },
+    "source": "user",
+    "prediction": null,
+    "probabilities": null,
+    "errorCode": "runtime_rejected",
+    "createdAt": "2026-11-29T10:59:38.553Z"
+  },
+  {
+    "id": "cmx1q8wce01jwvtvm5o0rm8ql",
+    "requestId": "eval-42-error-3-61",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.013,
+    "gatewayMs": 6.826708000000508,
+    "features": {
+      "petal_width": 1.4,
+      "sepal_width": 3.2,
+      "petal_length": 4.7,
+      "sepal_length": 7
+    },
+    "source": "user",
+    "prediction": "versicolor",
+    "probabilities": {
+      "setosa": 0.019418736575024888,
+      "virginica": 0.3069251333885653,
+      "versicolor": 0.6736561300364098
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.558Z"
+  },
+  {
+    "id": "cmx1q8wcg01jxvtvmax88qq4r",
+    "requestId": "eval-42-error-3-60",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.014,
+    "gatewayMs": 12.905041999998502,
+    "features": {
+      "petal_width": 0.2,
+      "sepal_width": 3.5,
+      "petal_length": 1.4,
+      "sepal_length": 5.1
+    },
+    "source": "user",
+    "prediction": "setosa",
+    "probabilities": {
+      "setosa": 0.9680978063234739,
+      "virginica": 0.00001661013826402268,
+      "versicolor": 0.03188558353826214
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.560Z"
+  },
+  {
+    "id": "cmx1q8wcg01jyvtvmgupkb2zt",
+    "requestId": "eval-42-error-3-63",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.012,
+    "gatewayMs": 7.320041000000856,
+    "features": {
+      "petal_width": 0.2,
+      "sepal_width": 3.5,
+      "petal_length": 1.4,
+      "sepal_length": 5.1
+    },
+    "source": "user",
+    "prediction": "setosa",
+    "probabilities": {
+      "setosa": 0.9680978063234739,
+      "virginica": 0.00001661013826402268,
+      "versicolor": 0.03188558353826214
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.560Z"
+  },
+  {
+    "id": "cmx1q8wcg01jzvtvmu1aesq84",
+    "requestId": "eval-42-error-3-62",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.009,
+    "gatewayMs": 7.556334000000788,
+    "features": {
+      "petal_width": 2.5,
+      "sepal_width": 3.3,
+      "petal_length": 6,
+      "sepal_length": 6.3
+    },
+    "source": "user",
+    "prediction": "virginica",
+    "probabilities": {
+      "setosa": 0.0004353727716446861,
+      "virginica": 0.9771314958390596,
+      "versicolor": 0.02243313138929571
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.560Z"
+  },
+  {
+    "id": "cmx1q8wd001k0vtvmes8qyszk",
+    "requestId": "eval-42-error-3-67",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qx30007vtvmiu44m6vg",
+    "slot": "green",
+    "role": "candidate",
+    "status": "failed",
+    "inferenceMs": null,
+    "gatewayMs": 7.434999999999491,
+    "features": {
+      "petal_width": 1.4,
+      "sepal_width": 3.2,
+      "petal_length": 4.7,
+      "sepal_length": 7
+    },
+    "source": "user",
+    "prediction": null,
+    "probabilities": null,
+    "errorCode": "runtime_rejected",
+    "createdAt": "2026-11-29T10:59:38.580Z"
+  },
+  {
+    "id": "cmx1q8wd501k1vtvmllfcfjp5",
+    "requestId": "eval-42-error-3-66",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qx30007vtvmiu44m6vg",
+    "slot": "green",
+    "role": "candidate",
+    "status": "failed",
+    "inferenceMs": null,
+    "gatewayMs": 12.408625000000029,
+    "features": {
+      "petal_width": 0.2,
+      "sepal_width": 3.5,
+      "petal_length": 1.4,
+      "sepal_length": 5.1
+    },
+    "source": "user",
+    "prediction": null,
+    "probabilities": null,
+    "errorCode": "runtime_rejected",
+    "createdAt": "2026-11-29T10:59:38.585Z"
+  },
+  {
+    "id": "cmx1q8wd601k3vtvmwiwjdx54",
+    "requestId": "eval-42-error-3-64",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.01,
+    "gatewayMs": 14.120084000000134,
+    "features": {
+      "petal_width": 1.4,
+      "sepal_width": 3.2,
+      "petal_length": 4.7,
+      "sepal_length": 7
+    },
+    "source": "user",
+    "prediction": "versicolor",
+    "probabilities": {
+      "setosa": 0.019418736575024888,
+      "virginica": 0.3069251333885653,
+      "versicolor": 0.6736561300364098
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.586Z"
+  },
+  {
+    "id": "cmx1q8wd601k2vtvm6hs4frwh",
+    "requestId": "eval-42-error-3-65",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.014,
+    "gatewayMs": 13.248249999998734,
+    "features": {
+      "petal_width": 2.5,
+      "sepal_width": 3.3,
+      "petal_length": 6,
+      "sepal_length": 6.3
+    },
+    "source": "user",
+    "prediction": "virginica",
+    "probabilities": {
+      "setosa": 0.0004353727716446861,
+      "virginica": 0.9771314958390596,
+      "versicolor": 0.02243313138929571
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.586Z"
+  },
+  {
+    "id": "cmx1q8wda01k4vtvmopju0h3p",
+    "requestId": "eval-42-error-3-67",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.012,
+    "gatewayMs": 16.753791000001,
+    "features": {
+      "petal_width": 1.4,
+      "sepal_width": 3.2,
+      "petal_length": 4.7,
+      "sepal_length": 7
+    },
+    "source": "user",
+    "prediction": "versicolor",
+    "probabilities": {
+      "setosa": 0.019418736575024888,
+      "virginica": 0.3069251333885653,
+      "versicolor": 0.6736561300364098
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.590Z"
+  },
+  {
+    "id": "cmx1q8wdb01k5vtvms304spnw",
+    "requestId": "eval-42-error-3-66",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.014,
+    "gatewayMs": 18.580000000001746,
+    "features": {
+      "petal_width": 0.2,
+      "sepal_width": 3.5,
+      "petal_length": 1.4,
+      "sepal_length": 5.1
+    },
+    "source": "user",
+    "prediction": "setosa",
+    "probabilities": {
+      "setosa": 0.9680978063234739,
+      "virginica": 0.00001661013826402268,
+      "versicolor": 0.03188558353826214
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.591Z"
+  },
+  {
+    "id": "cmx1q8wdt01k7vtvms3z1l3ee",
+    "requestId": "eval-42-error-3-68",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.013,
+    "gatewayMs": 9.510083000001032,
+    "features": {
+      "petal_width": 2.5,
+      "sepal_width": 3.3,
+      "petal_length": 6,
+      "sepal_length": 6.3
+    },
+    "source": "user",
+    "prediction": "virginica",
+    "probabilities": {
+      "setosa": 0.0004353727716446861,
+      "virginica": 0.9771314958390596,
+      "versicolor": 0.02243313138929571
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.609Z"
+  },
+  {
+    "id": "cmx1q8wdt01k6vtvmxgrasmvf",
+    "requestId": "eval-42-error-3-70",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qx30007vtvmiu44m6vg",
+    "slot": "green",
+    "role": "candidate",
+    "status": "failed",
+    "inferenceMs": null,
+    "gatewayMs": 7.1909579999992275,
+    "features": {
+      "petal_width": 1.4,
+      "sepal_width": 3.2,
+      "petal_length": 4.7,
+      "sepal_length": 7
+    },
+    "source": "user",
+    "prediction": null,
+    "probabilities": null,
+    "errorCode": "runtime_rejected",
+    "createdAt": "2026-11-29T10:59:38.609Z"
+  },
+  {
+    "id": "cmx1q8wdu01k8vtvmryne9a8z",
+    "requestId": "eval-42-error-3-69",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.016,
+    "gatewayMs": 10.456999999998516,
+    "features": {
+      "petal_width": 0.2,
+      "sepal_width": 3.5,
+      "petal_length": 1.4,
+      "sepal_length": 5.1
+    },
+    "source": "user",
+    "prediction": "setosa",
+    "probabilities": {
+      "setosa": 0.9680978063234739,
+      "virginica": 0.00001661013826402268,
+      "versicolor": 0.03188558353826214
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.610Z"
+  },
+  {
+    "id": "cmx1q8wdw01k9vtvmr1gkc32s",
+    "requestId": "eval-42-error-3-71",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.014,
+    "gatewayMs": 8.887166000000434,
+    "features": {
+      "petal_width": 2.5,
+      "sepal_width": 3.3,
+      "petal_length": 6,
+      "sepal_length": 6.3
+    },
+    "source": "user",
+    "prediction": "virginica",
+    "probabilities": {
+      "setosa": 0.0004353727716446861,
+      "virginica": 0.9771314958390596,
+      "versicolor": 0.02243313138929571
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.612Z"
+  },
+  {
+    "id": "cmx1q8wdz01kavtvm8z8heng8",
+    "requestId": "eval-42-error-3-70",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.013,
+    "gatewayMs": 13.400625000000218,
+    "features": {
+      "petal_width": 1.4,
+      "sepal_width": 3.2,
+      "petal_length": 4.7,
+      "sepal_length": 7
+    },
+    "source": "user",
+    "prediction": "versicolor",
+    "probabilities": {
+      "setosa": 0.019418736575024888,
+      "virginica": 0.3069251333885653,
+      "versicolor": 0.6736561300364098
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.615Z"
+  },
+  {
+    "id": "cmx1q8wef01kcvtvmpgqgo93n",
+    "requestId": "eval-42-error-3-72",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.016,
+    "gatewayMs": 7.4247919999997976,
+    "features": {
+      "petal_width": 0.2,
+      "sepal_width": 3.5,
+      "petal_length": 1.4,
+      "sepal_length": 5.1
+    },
+    "source": "user",
+    "prediction": "setosa",
+    "probabilities": {
+      "setosa": 0.9680978063234739,
+      "virginica": 0.00001661013826402268,
+      "versicolor": 0.03188558353826214
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.631Z"
+  },
+  {
+    "id": "cmx1q8wef01kbvtvm6laekzkv",
+    "requestId": "eval-42-error-3-74",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.053,
+    "gatewayMs": 6.879790999999386,
+    "features": {
+      "petal_width": 2.5,
+      "sepal_width": 3.3,
+      "petal_length": 6,
+      "sepal_length": 6.3
+    },
+    "source": "user",
+    "prediction": "virginica",
+    "probabilities": {
+      "setosa": 0.0004353727716446861,
+      "virginica": 0.9771314958390596,
+      "versicolor": 0.02243313138929571
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.631Z"
+  },
+  {
+    "id": "cmx1q8weg01kdvtvmc5mqv8sr",
+    "requestId": "eval-42-error-3-73",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.015,
+    "gatewayMs": 8.33508299999994,
+    "features": {
+      "petal_width": 1.4,
+      "sepal_width": 3.2,
+      "petal_length": 4.7,
+      "sepal_length": 7
+    },
+    "source": "user",
+    "prediction": "versicolor",
+    "probabilities": {
+      "setosa": 0.019418736575024888,
+      "virginica": 0.3069251333885653,
+      "versicolor": 0.6736561300364098
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.632Z"
+  },
+  {
+    "id": "cmx1q8wei01kevtvmgq3vjqjw",
+    "requestId": "eval-42-error-3-75",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.009,
+    "gatewayMs": 6.63708299999962,
+    "features": {
+      "petal_width": 0.2,
+      "sepal_width": 3.5,
+      "petal_length": 1.4,
+      "sepal_length": 5.1
+    },
+    "source": "user",
+    "prediction": "setosa",
+    "probabilities": {
+      "setosa": 0.9680978063234739,
+      "virginica": 0.00001661013826402268,
+      "versicolor": 0.03188558353826214
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.634Z"
+  },
+  {
+    "id": "cmx1q8wf101kfvtvmscnzglud",
+    "requestId": "eval-42-error-3-77",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qx30007vtvmiu44m6vg",
+    "slot": "green",
+    "role": "candidate",
+    "status": "failed",
+    "inferenceMs": null,
+    "gatewayMs": 7,
+    "features": {
+      "petal_width": 2.5,
+      "sepal_width": 3.3,
+      "petal_length": 6,
+      "sepal_length": 6.3
+    },
+    "source": "user",
+    "prediction": null,
+    "probabilities": null,
+    "errorCode": "runtime_rejected",
+    "createdAt": "2026-11-29T10:59:38.653Z"
+  },
+  {
+    "id": "cmx1q8wf401kgvtvmya516cx0",
+    "requestId": "eval-42-error-3-78",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.016,
+    "gatewayMs": 11.125040999999328,
+    "features": {
+      "petal_width": 0.2,
+      "sepal_width": 3.5,
+      "petal_length": 1.4,
+      "sepal_length": 5.1
+    },
+    "source": "user",
+    "prediction": "setosa",
+    "probabilities": {
+      "setosa": 0.9680978063234739,
+      "virginica": 0.00001661013826402268,
+      "versicolor": 0.03188558353826214
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.656Z"
+  },
+  {
+    "id": "cmx1q8wf501khvtvmfdm04p1y",
+    "requestId": "eval-42-error-3-76",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.012,
+    "gatewayMs": 11.486666000000696,
+    "features": {
+      "petal_width": 1.4,
+      "sepal_width": 3.2,
+      "petal_length": 4.7,
+      "sepal_length": 7
+    },
+    "source": "user",
+    "prediction": "versicolor",
+    "probabilities": {
+      "setosa": 0.019418736575024888,
+      "virginica": 0.3069251333885653,
+      "versicolor": 0.6736561300364098
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.657Z"
+  },
+  {
+    "id": "cmx1q8wf601kivtvm8tc3ug38",
+    "requestId": "eval-42-error-3-79",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qx30007vtvmiu44m6vg",
+    "slot": "green",
+    "role": "candidate",
+    "status": "failed",
+    "inferenceMs": null,
+    "gatewayMs": 10.592790999999124,
+    "features": {
+      "petal_width": 1.4,
+      "sepal_width": 3.2,
+      "petal_length": 4.7,
+      "sepal_length": 7
+    },
+    "source": "user",
+    "prediction": null,
+    "probabilities": null,
+    "errorCode": "runtime_rejected",
+    "createdAt": "2026-11-29T10:59:38.658Z"
+  },
+  {
+    "id": "cmx1q8wf801kjvtvmct70675f",
+    "requestId": "eval-42-error-3-77",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.015,
+    "gatewayMs": 15.014000000001033,
+    "features": {
+      "petal_width": 2.5,
+      "sepal_width": 3.3,
+      "petal_length": 6,
+      "sepal_length": 6.3
+    },
+    "source": "user",
+    "prediction": "virginica",
+    "probabilities": {
+      "setosa": 0.0004353727716446861,
+      "virginica": 0.9771314958390596,
+      "versicolor": 0.02243313138929571
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.660Z"
+  },
+  {
+    "id": "cmx1q8wfc01kkvtvm5ccmed8i",
+    "requestId": "eval-42-error-3-79",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.013,
+    "gatewayMs": 16.50983300000007,
+    "features": {
+      "petal_width": 1.4,
+      "sepal_width": 3.2,
+      "petal_length": 4.7,
+      "sepal_length": 7
+    },
+    "source": "user",
+    "prediction": "versicolor",
+    "probabilities": {
+      "setosa": 0.019418736575024888,
+      "virginica": 0.3069251333885653,
+      "versicolor": 0.6736561300364098
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.664Z"
+  },
+  {
+    "id": "cmx1q8wfo01klvtvmx1nf9l0l",
+    "requestId": "eval-42-error-3-80",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.013,
+    "gatewayMs": 6.317250000000058,
+    "features": {
+      "petal_width": 2.5,
+      "sepal_width": 3.3,
+      "petal_length": 6,
+      "sepal_length": 6.3
+    },
+    "source": "user",
+    "prediction": "virginica",
+    "probabilities": {
+      "setosa": 0.0004353727716446861,
+      "virginica": 0.9771314958390596,
+      "versicolor": 0.02243313138929571
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.676Z"
+  },
+  {
+    "id": "cmx1q8wfp01kmvtvmzwp2vqou",
+    "requestId": "eval-42-error-3-81",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qx30007vtvmiu44m6vg",
+    "slot": "green",
+    "role": "candidate",
+    "status": "failed",
+    "inferenceMs": null,
+    "gatewayMs": 7.220375000000786,
+    "features": {
+      "petal_width": 0.2,
+      "sepal_width": 3.5,
+      "petal_length": 1.4,
+      "sepal_length": 5.1
+    },
+    "source": "user",
+    "prediction": null,
+    "probabilities": null,
+    "errorCode": "runtime_rejected",
+    "createdAt": "2026-11-29T10:59:38.677Z"
+  },
+  {
+    "id": "cmx1q8wfr01knvtvmy6dnyjpi",
+    "requestId": "eval-42-error-3-82",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.013,
+    "gatewayMs": 5.957957999999053,
+    "features": {
+      "petal_width": 1.4,
+      "sepal_width": 3.2,
+      "petal_length": 4.7,
+      "sepal_length": 7
+    },
+    "source": "user",
+    "prediction": "versicolor",
+    "probabilities": {
+      "setosa": 0.019418736575024888,
+      "virginica": 0.3069251333885653,
+      "versicolor": 0.6736561300364098
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.679Z"
+  },
+  {
+    "id": "cmx1q8wfv01kpvtvmhbuk8gr7",
+    "requestId": "eval-42-error-3-83",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.01,
+    "gatewayMs": 6.273958000001585,
+    "features": {
+      "petal_width": 2.5,
+      "sepal_width": 3.3,
+      "petal_length": 6,
+      "sepal_length": 6.3
+    },
+    "source": "user",
+    "prediction": "virginica",
+    "probabilities": {
+      "setosa": 0.0004353727716446861,
+      "virginica": 0.9771314958390596,
+      "versicolor": 0.02243313138929571
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.683Z"
+  },
+  {
+    "id": "cmx1q8wfv01kovtvm6ufibat2",
+    "requestId": "eval-42-error-3-81",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.012,
+    "gatewayMs": 13.046875,
+    "features": {
+      "petal_width": 0.2,
+      "sepal_width": 3.5,
+      "petal_length": 1.4,
+      "sepal_length": 5.1
+    },
+    "source": "user",
+    "prediction": "setosa",
+    "probabilities": {
+      "setosa": 0.9680978063234739,
+      "virginica": 0.00001661013826402268,
+      "versicolor": 0.03188558353826214
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.683Z"
+  },
+  {
+    "id": "cmx1q8wga01krvtvm4swgzy6y",
+    "requestId": "eval-42-error-3-85",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.013,
+    "gatewayMs": 6.742583000001105,
+    "features": {
+      "petal_width": 1.4,
+      "sepal_width": 3.2,
+      "petal_length": 4.7,
+      "sepal_length": 7
+    },
+    "source": "user",
+    "prediction": "versicolor",
+    "probabilities": {
+      "setosa": 0.019418736575024888,
+      "virginica": 0.3069251333885653,
+      "versicolor": 0.6736561300364098
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.698Z"
+  },
+  {
+    "id": "cmx1q8wga01kqvtvmxmts6b7r",
+    "requestId": "eval-42-error-3-84",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.017,
+    "gatewayMs": 7.538583000001381,
+    "features": {
+      "petal_width": 0.2,
+      "sepal_width": 3.5,
+      "petal_length": 1.4,
+      "sepal_length": 5.1
+    },
+    "source": "user",
+    "prediction": "setosa",
+    "probabilities": {
+      "setosa": 0.9680978063234739,
+      "virginica": 0.00001661013826402268,
+      "versicolor": 0.03188558353826214
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.698Z"
+  },
+  {
+    "id": "cmx1q8wgh01ktvtvmb1ufqtyh",
+    "requestId": "eval-42-error-3-86",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.012,
+    "gatewayMs": 10.087041999999201,
+    "features": {
+      "petal_width": 2.5,
+      "sepal_width": 3.3,
+      "petal_length": 6,
+      "sepal_length": 6.3
+    },
+    "source": "user",
+    "prediction": "virginica",
+    "probabilities": {
+      "setosa": 0.0004353727716446861,
+      "virginica": 0.9771314958390596,
+      "versicolor": 0.02243313138929571
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.705Z"
+  },
+  {
+    "id": "cmx1q8wgh01ksvtvmg0giirsw",
+    "requestId": "eval-42-error-3-87",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.012,
+    "gatewayMs": 9.638499999999112,
+    "features": {
+      "petal_width": 0.2,
+      "sepal_width": 3.5,
+      "petal_length": 1.4,
+      "sepal_length": 5.1
+    },
+    "source": "user",
+    "prediction": "setosa",
+    "probabilities": {
+      "setosa": 0.9680978063234739,
+      "virginica": 0.00001661013826402268,
+      "versicolor": 0.03188558353826214
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.705Z"
+  },
+  {
+    "id": "cmx1q8wgu01kuvtvmp9fst77d",
+    "requestId": "eval-42-error-3-88",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.017,
+    "gatewayMs": 7.875332999999955,
+    "features": {
+      "petal_width": 1.4,
+      "sepal_width": 3.2,
+      "petal_length": 4.7,
+      "sepal_length": 7
+    },
+    "source": "user",
+    "prediction": "versicolor",
+    "probabilities": {
+      "setosa": 0.019418736575024888,
+      "virginica": 0.3069251333885653,
+      "versicolor": 0.6736561300364098
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.718Z"
+  },
+  {
+    "id": "cmx1q8wgv01kvvtvmk3wai3xz",
+    "requestId": "eval-42-error-3-89",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.012,
+    "gatewayMs": 7.980457999999999,
+    "features": {
+      "petal_width": 2.5,
+      "sepal_width": 3.3,
+      "petal_length": 6,
+      "sepal_length": 6.3
+    },
+    "source": "user",
+    "prediction": "virginica",
+    "probabilities": {
+      "setosa": 0.0004353727716446861,
+      "virginica": 0.9771314958390596,
+      "versicolor": 0.02243313138929571
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.719Z"
+  },
+  {
+    "id": "cmx1q8wh501kxvtvmxpkhdrla",
+    "requestId": "eval-42-error-3-90",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.028,
+    "gatewayMs": 11.557208000000173,
+    "features": {
+      "petal_width": 0.2,
+      "sepal_width": 3.5,
+      "petal_length": 1.4,
+      "sepal_length": 5.1
+    },
+    "source": "user",
+    "prediction": "setosa",
+    "probabilities": {
+      "setosa": 0.9680978063234739,
+      "virginica": 0.00001661013826402268,
+      "versicolor": 0.03188558353826214
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.729Z"
+  },
+  {
+    "id": "cmx1q8wh501kwvtvm6so7pe52",
+    "requestId": "eval-42-error-3-91",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.012,
+    "gatewayMs": 11.051375000000917,
+    "features": {
+      "petal_width": 1.4,
+      "sepal_width": 3.2,
+      "petal_length": 4.7,
+      "sepal_length": 7
+    },
+    "source": "user",
+    "prediction": "versicolor",
+    "probabilities": {
+      "setosa": 0.019418736575024888,
+      "virginica": 0.3069251333885653,
+      "versicolor": 0.6736561300364098
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.729Z"
+  },
+  {
+    "id": "cmx1q8whi01kzvtvmnow19h2s",
+    "requestId": "eval-42-error-3-93",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.012,
+    "gatewayMs": 7.909375000001091,
+    "features": {
+      "petal_width": 0.2,
+      "sepal_width": 3.5,
+      "petal_length": 1.4,
+      "sepal_length": 5.1
+    },
+    "source": "user",
+    "prediction": "setosa",
+    "probabilities": {
+      "setosa": 0.9680978063234739,
+      "virginica": 0.00001661013826402268,
+      "versicolor": 0.03188558353826214
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.742Z"
+  },
+  {
+    "id": "cmx1q8whi01kyvtvm56v4zeww",
+    "requestId": "eval-42-error-3-92",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.016,
+    "gatewayMs": 7.617833000000246,
+    "features": {
+      "petal_width": 2.5,
+      "sepal_width": 3.3,
+      "petal_length": 6,
+      "sepal_length": 6.3
+    },
+    "source": "user",
+    "prediction": "virginica",
+    "probabilities": {
+      "setosa": 0.0004353727716446861,
+      "virginica": 0.9771314958390596,
+      "versicolor": 0.02243313138929571
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.742Z"
+  },
+  {
+    "id": "cmx1q8whq01l1vtvmdlltksbf",
+    "requestId": "eval-42-error-3-94",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.013,
+    "gatewayMs": 7.920625000000655,
+    "features": {
+      "petal_width": 1.4,
+      "sepal_width": 3.2,
+      "petal_length": 4.7,
+      "sepal_length": 7
+    },
+    "source": "user",
+    "prediction": "versicolor",
+    "probabilities": {
+      "setosa": 0.019418736575024888,
+      "virginica": 0.3069251333885653,
+      "versicolor": 0.6736561300364098
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.750Z"
+  },
+  {
+    "id": "cmx1q8whq01l0vtvmv2g6p0g2",
+    "requestId": "eval-42-error-3-95",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.012,
+    "gatewayMs": 7.573041999999987,
+    "features": {
+      "petal_width": 2.5,
+      "sepal_width": 3.3,
+      "petal_length": 6,
+      "sepal_length": 6.3
+    },
+    "source": "user",
+    "prediction": "virginica",
+    "probabilities": {
+      "setosa": 0.0004353727716446861,
+      "virginica": 0.9771314958390596,
+      "versicolor": 0.02243313138929571
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.750Z"
+  },
+  {
+    "id": "cmx1q8wi201l2vtvmgypj1sr2",
+    "requestId": "eval-42-error-3-97",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.017,
+    "gatewayMs": 6.517832999999882,
+    "features": {
+      "petal_width": 1.4,
+      "sepal_width": 3.2,
+      "petal_length": 4.7,
+      "sepal_length": 7
+    },
+    "source": "user",
+    "prediction": "versicolor",
+    "probabilities": {
+      "setosa": 0.019418736575024888,
+      "virginica": 0.3069251333885653,
+      "versicolor": 0.6736561300364098
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.762Z"
+  },
+  {
+    "id": "cmx1q8wi301l3vtvml4hmf07l",
+    "requestId": "eval-42-error-3-96",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qx30007vtvmiu44m6vg",
+    "slot": "green",
+    "role": "candidate",
+    "status": "failed",
+    "inferenceMs": null,
+    "gatewayMs": 7.960291999999754,
+    "features": {
+      "petal_width": 0.2,
+      "sepal_width": 3.5,
+      "petal_length": 1.4,
+      "sepal_length": 5.1
+    },
+    "source": "user",
+    "prediction": null,
+    "probabilities": null,
+    "errorCode": "runtime_rejected",
+    "createdAt": "2026-11-29T10:59:38.763Z"
+  },
+  {
+    "id": "cmx1q8wie01l4vtvm3b6tbjpj",
+    "requestId": "eval-42-error-3-96",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.021,
+    "gatewayMs": 18.400832999999693,
+    "features": {
+      "petal_width": 0.2,
+      "sepal_width": 3.5,
+      "petal_length": 1.4,
+      "sepal_length": 5.1
+    },
+    "source": "user",
+    "prediction": "setosa",
+    "probabilities": {
+      "setosa": 0.9680978063234739,
+      "virginica": 0.00001661013826402268,
+      "versicolor": 0.03188558353826214
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.774Z"
+  },
+  {
+    "id": "cmx1q8wie01l5vtvm2xdy7nlo",
+    "requestId": "eval-42-error-3-98",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.007,
+    "gatewayMs": 11.72466699999859,
+    "features": {
+      "petal_width": 2.5,
+      "sepal_width": 3.3,
+      "petal_length": 6,
+      "sepal_length": 6.3
+    },
+    "source": "user",
+    "prediction": "virginica",
+    "probabilities": {
+      "setosa": 0.0004353727716446861,
+      "virginica": 0.9771314958390596,
+      "versicolor": 0.02243313138929571
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.774Z"
+  },
+  {
+    "id": "cmx1q8wie01l6vtvmgay702df",
+    "requestId": "eval-42-error-3-99",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.006,
+    "gatewayMs": 11.816667000000962,
+    "features": {
+      "petal_width": 0.2,
+      "sepal_width": 3.5,
+      "petal_length": 1.4,
+      "sepal_length": 5.1
+    },
+    "source": "user",
+    "prediction": "setosa",
+    "probabilities": {
+      "setosa": 0.9680978063234739,
+      "virginica": 0.00001661013826402268,
+      "versicolor": 0.03188558353826214
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.774Z"
+  },
+  {
+    "id": "cmx1q8win01l7vtvmva287tzc",
+    "requestId": "eval-42-error-3-100",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.013,
+    "gatewayMs": 7.206833999998707,
+    "features": {
+      "petal_width": 1.4,
+      "sepal_width": 3.2,
+      "petal_length": 4.7,
+      "sepal_length": 7
+    },
+    "source": "user",
+    "prediction": "versicolor",
+    "probabilities": {
+      "setosa": 0.019418736575024888,
+      "virginica": 0.3069251333885653,
+      "versicolor": 0.6736561300364098
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.783Z"
+  },
+  {
+    "id": "cmx1q8wiy01l8vtvmtzqwh2sh",
+    "requestId": "eval-42-error-3-103",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.012,
+    "gatewayMs": 5.699791000000914,
+    "features": {
+      "petal_width": 1.4,
+      "sepal_width": 3.2,
+      "petal_length": 4.7,
+      "sepal_length": 7
+    },
+    "source": "user",
+    "prediction": "versicolor",
+    "probabilities": {
+      "setosa": 0.019418736575024888,
+      "virginica": 0.3069251333885653,
+      "versicolor": 0.6736561300364098
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.794Z"
+  },
+  {
+    "id": "cmx1q8wiz01l9vtvmxwdii4kf",
+    "requestId": "eval-42-error-3-102",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.012,
+    "gatewayMs": 7.4458749999994325,
+    "features": {
+      "petal_width": 0.2,
+      "sepal_width": 3.5,
+      "petal_length": 1.4,
+      "sepal_length": 5.1
+    },
+    "source": "user",
+    "prediction": "setosa",
+    "probabilities": {
+      "setosa": 0.9680978063234739,
+      "virginica": 0.00001661013826402268,
+      "versicolor": 0.03188558353826214
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.795Z"
+  },
+  {
+    "id": "cmx1q8wiz01lavtvm0wpfkoaf",
+    "requestId": "eval-42-error-3-101",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.012,
+    "gatewayMs": 7.768416999999317,
+    "features": {
+      "petal_width": 2.5,
+      "sepal_width": 3.3,
+      "petal_length": 6,
+      "sepal_length": 6.3
+    },
+    "source": "user",
+    "prediction": "virginica",
+    "probabilities": {
+      "setosa": 0.0004353727716446861,
+      "virginica": 0.9771314958390596,
+      "versicolor": 0.02243313138929571
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.795Z"
+  },
+  {
+    "id": "cmx1q8wj501lbvtvmt4olkrej",
+    "requestId": "eval-42-error-3-104",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.011,
+    "gatewayMs": 5.51745899999878,
+    "features": {
+      "petal_width": 2.5,
+      "sepal_width": 3.3,
+      "petal_length": 6,
+      "sepal_length": 6.3
+    },
+    "source": "user",
+    "prediction": "virginica",
+    "probabilities": {
+      "setosa": 0.0004353727716446861,
+      "virginica": 0.9771314958390596,
+      "versicolor": 0.02243313138929571
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.801Z"
+  },
+  {
+    "id": "cmx1q8wjj01lcvtvm4fkc5rzs",
+    "requestId": "eval-42-error-3-107",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.014,
+    "gatewayMs": 7.637500000000728,
+    "features": {
+      "petal_width": 2.5,
+      "sepal_width": 3.3,
+      "petal_length": 6,
+      "sepal_length": 6.3
+    },
+    "source": "user",
+    "prediction": "virginica",
+    "probabilities": {
+      "setosa": 0.0004353727716446861,
+      "virginica": 0.9771314958390596,
+      "versicolor": 0.02243313138929571
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.815Z"
+  },
+  {
+    "id": "cmx1q8wjj01ldvtvmyoofsn7k",
+    "requestId": "eval-42-error-3-106",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.009,
+    "gatewayMs": 7.880041000000347,
+    "features": {
+      "petal_width": 1.4,
+      "sepal_width": 3.2,
+      "petal_length": 4.7,
+      "sepal_length": 7
+    },
+    "source": "user",
+    "prediction": "versicolor",
+    "probabilities": {
+      "setosa": 0.019418736575024888,
+      "virginica": 0.3069251333885653,
+      "versicolor": 0.6736561300364098
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.815Z"
+  },
+  {
+    "id": "cmx1q8wjk01levtvm6rrx8ncb",
+    "requestId": "eval-42-error-3-105",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.007,
+    "gatewayMs": 8.348375000001397,
+    "features": {
+      "petal_width": 0.2,
+      "sepal_width": 3.5,
+      "petal_length": 1.4,
+      "sepal_length": 5.1
+    },
+    "source": "user",
+    "prediction": "setosa",
+    "probabilities": {
+      "setosa": 0.9680978063234739,
+      "virginica": 0.00001661013826402268,
+      "versicolor": 0.03188558353826214
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.816Z"
+  },
+  {
+    "id": "cmx1q8wjm01lfvtvmruppy4i9",
+    "requestId": "eval-42-error-3-108",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.011,
+    "gatewayMs": 4.178417000000991,
+    "features": {
+      "petal_width": 0.2,
+      "sepal_width": 3.5,
+      "petal_length": 1.4,
+      "sepal_length": 5.1
+    },
+    "source": "user",
+    "prediction": "setosa",
+    "probabilities": {
+      "setosa": 0.9680978063234739,
+      "virginica": 0.00001661013826402268,
+      "versicolor": 0.03188558353826214
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.818Z"
+  },
+  {
+    "id": "cmx1q8wk501lgvtvme4t4zvpi",
+    "requestId": "eval-42-error-3-110",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.014,
+    "gatewayMs": 6.519083999999566,
+    "features": {
+      "petal_width": 2.5,
+      "sepal_width": 3.3,
+      "petal_length": 6,
+      "sepal_length": 6.3
+    },
+    "source": "user",
+    "prediction": "virginica",
+    "probabilities": {
+      "setosa": 0.0004353727716446861,
+      "virginica": 0.9771314958390596,
+      "versicolor": 0.02243313138929571
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.837Z"
+  },
+  {
+    "id": "cmx1q8wk701livtvm2e7n22n7",
+    "requestId": "eval-42-error-3-112",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.011,
+    "gatewayMs": 8.648875000000771,
+    "features": {
+      "petal_width": 1.4,
+      "sepal_width": 3.2,
+      "petal_length": 4.7,
+      "sepal_length": 7
+    },
+    "source": "user",
+    "prediction": "versicolor",
+    "probabilities": {
+      "setosa": 0.019418736575024888,
+      "virginica": 0.3069251333885653,
+      "versicolor": 0.6736561300364098
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.839Z"
+  },
+  {
+    "id": "cmx1q8wk701ljvtvmzuwsyzb9",
+    "requestId": "eval-42-error-3-109",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.01,
+    "gatewayMs": 9.049041000000216,
+    "features": {
+      "petal_width": 1.4,
+      "sepal_width": 3.2,
+      "petal_length": 4.7,
+      "sepal_length": 7
+    },
+    "source": "user",
+    "prediction": "versicolor",
+    "probabilities": {
+      "setosa": 0.019418736575024888,
+      "virginica": 0.3069251333885653,
+      "versicolor": 0.6736561300364098
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.839Z"
+  },
+  {
+    "id": "cmx1q8wk701lhvtvmqbfvfjac",
+    "requestId": "eval-42-error-3-111",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.009,
+    "gatewayMs": 8.15570900000057,
+    "features": {
+      "petal_width": 0.2,
+      "sepal_width": 3.5,
+      "petal_length": 1.4,
+      "sepal_length": 5.1
+    },
+    "source": "user",
+    "prediction": "setosa",
+    "probabilities": {
+      "setosa": 0.9680978063234739,
+      "virginica": 0.00001661013826402268,
+      "versicolor": 0.03188558353826214
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.839Z"
+  },
+  {
+    "id": "cmx1q8wkq01lkvtvmrhbe6j6v",
+    "requestId": "eval-42-error-3-115",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qx30007vtvmiu44m6vg",
+    "slot": "green",
+    "role": "candidate",
+    "status": "failed",
+    "inferenceMs": null,
+    "gatewayMs": 6.735167000000729,
+    "features": {
+      "petal_width": 1.4,
+      "sepal_width": 3.2,
+      "petal_length": 4.7,
+      "sepal_length": 7
+    },
+    "source": "user",
+    "prediction": null,
+    "probabilities": null,
+    "errorCode": "runtime_rejected",
+    "createdAt": "2026-11-29T10:59:38.858Z"
+  },
+  {
+    "id": "cmx1q8wkt01lmvtvmd81m9guy",
+    "requestId": "eval-42-error-3-116",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.013,
+    "gatewayMs": 10.124332999999751,
+    "features": {
+      "petal_width": 2.5,
+      "sepal_width": 3.3,
+      "petal_length": 6,
+      "sepal_length": 6.3
+    },
+    "source": "user",
+    "prediction": "virginica",
+    "probabilities": {
+      "setosa": 0.0004353727716446861,
+      "virginica": 0.9771314958390596,
+      "versicolor": 0.02243313138929571
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.861Z"
+  },
+  {
+    "id": "cmx1q8wkt01llvtvmpq16mhdw",
+    "requestId": "eval-42-error-3-114",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.012,
+    "gatewayMs": 9.97345900000073,
+    "features": {
+      "petal_width": 0.2,
+      "sepal_width": 3.5,
+      "petal_length": 1.4,
+      "sepal_length": 5.1
+    },
+    "source": "user",
+    "prediction": "setosa",
+    "probabilities": {
+      "setosa": 0.9680978063234739,
+      "virginica": 0.00001661013826402268,
+      "versicolor": 0.03188558353826214
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.861Z"
+  },
+  {
+    "id": "cmx1q8wku01lnvtvm1jj52pyn",
+    "requestId": "eval-42-error-3-113",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.011,
+    "gatewayMs": 11.197957999998835,
+    "features": {
+      "petal_width": 2.5,
+      "sepal_width": 3.3,
+      "petal_length": 6,
+      "sepal_length": 6.3
+    },
+    "source": "user",
+    "prediction": "virginica",
+    "probabilities": {
+      "setosa": 0.0004353727716446861,
+      "virginica": 0.9771314958390596,
+      "versicolor": 0.02243313138929571
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.862Z"
+  },
+  {
+    "id": "cmx1q8wkw01lovtvmql4mlenm",
+    "requestId": "eval-42-error-3-115",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.014,
+    "gatewayMs": 13.11108299999978,
+    "features": {
+      "petal_width": 1.4,
+      "sepal_width": 3.2,
+      "petal_length": 4.7,
+      "sepal_length": 7
+    },
+    "source": "user",
+    "prediction": "versicolor",
+    "probabilities": {
+      "setosa": 0.019418736575024888,
+      "virginica": 0.3069251333885653,
+      "versicolor": 0.6736561300364098
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.864Z"
+  },
+  {
+    "id": "cmx1q8wlf01lsvtvmrixe70ya",
+    "requestId": "eval-42-error-3-119",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.009,
+    "gatewayMs": 8.718957999999475,
+    "features": {
+      "petal_width": 2.5,
+      "sepal_width": 3.3,
+      "petal_length": 6,
+      "sepal_length": 6.3
+    },
+    "source": "user",
+    "prediction": "virginica",
+    "probabilities": {
+      "setosa": 0.0004353727716446861,
+      "virginica": 0.9771314958390596,
+      "versicolor": 0.02243313138929571
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.883Z"
+  },
+  {
+    "id": "cmx1q8wlf01lrvtvma9eofxwn",
+    "requestId": "eval-42-error-3-118",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.011,
+    "gatewayMs": 8.741500000000087,
+    "features": {
+      "petal_width": 1.4,
+      "sepal_width": 3.2,
+      "petal_length": 4.7,
+      "sepal_length": 7
+    },
+    "source": "user",
+    "prediction": "versicolor",
+    "probabilities": {
+      "setosa": 0.019418736575024888,
+      "virginica": 0.3069251333885653,
+      "versicolor": 0.6736561300364098
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.883Z"
+  },
+  {
+    "id": "cmx1q8wlf01lpvtvmb3n7ddiy",
+    "requestId": "eval-42-error-3-117",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.015,
+    "gatewayMs": 8.074415999999474,
+    "features": {
+      "petal_width": 0.2,
+      "sepal_width": 3.5,
+      "petal_length": 1.4,
+      "sepal_length": 5.1
+    },
+    "source": "user",
+    "prediction": "setosa",
+    "probabilities": {
+      "setosa": 0.9680978063234739,
+      "virginica": 0.00001661013826402268,
+      "versicolor": 0.03188558353826214
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.883Z"
+  },
+  {
+    "id": "cmx1q8wlf01lqvtvmabxvz7cy",
+    "requestId": "eval-42-error-3-120",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.03,
+    "gatewayMs": 7.502208999998402,
+    "features": {
+      "petal_width": 0.2,
+      "sepal_width": 3.5,
+      "petal_length": 1.4,
+      "sepal_length": 5.1
+    },
+    "source": "user",
+    "prediction": "setosa",
+    "probabilities": {
+      "setosa": 0.9680978063234739,
+      "virginica": 0.00001661013826402268,
+      "versicolor": 0.03188558353826214
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.883Z"
+  },
+  {
+    "id": "cmx1q8wlz01ltvtvmaoduztyo",
+    "requestId": "eval-42-error-3-123",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.016,
+    "gatewayMs": 6.023957999999766,
+    "features": {
+      "petal_width": 0.2,
+      "sepal_width": 3.5,
+      "petal_length": 1.4,
+      "sepal_length": 5.1
+    },
+    "source": "user",
+    "prediction": "setosa",
+    "probabilities": {
+      "setosa": 0.9680978063234739,
+      "virginica": 0.00001661013826402268,
+      "versicolor": 0.03188558353826214
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.903Z"
+  },
+  {
+    "id": "cmx1q8wm001luvtvmwnvx845e",
+    "requestId": "eval-42-error-3-122",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.012,
+    "gatewayMs": 7.466291999999157,
+    "features": {
+      "petal_width": 2.5,
+      "sepal_width": 3.3,
+      "petal_length": 6,
+      "sepal_length": 6.3
+    },
+    "source": "user",
+    "prediction": "virginica",
+    "probabilities": {
+      "setosa": 0.0004353727716446861,
+      "virginica": 0.9771314958390596,
+      "versicolor": 0.02243313138929571
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.904Z"
+  },
+  {
+    "id": "cmx1q8wm101lvvtvm1a85hovi",
+    "requestId": "eval-42-error-3-121",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.013,
+    "gatewayMs": 7.776332999999795,
+    "features": {
+      "petal_width": 1.4,
+      "sepal_width": 3.2,
+      "petal_length": 4.7,
+      "sepal_length": 7
+    },
+    "source": "user",
+    "prediction": "versicolor",
+    "probabilities": {
+      "setosa": 0.019418736575024888,
+      "virginica": 0.3069251333885653,
+      "versicolor": 0.6736561300364098
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.905Z"
+  },
+  {
+    "id": "cmx1q8wm101lwvtvmp6dz12vn",
+    "requestId": "eval-42-error-3-124",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.012,
+    "gatewayMs": 7.039208000000144,
+    "features": {
+      "petal_width": 1.4,
+      "sepal_width": 3.2,
+      "petal_length": 4.7,
+      "sepal_length": 7
+    },
+    "source": "user",
+    "prediction": "versicolor",
+    "probabilities": {
+      "setosa": 0.019418736575024888,
+      "virginica": 0.3069251333885653,
+      "versicolor": 0.6736561300364098
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.905Z"
+  },
+  {
+    "id": "cmx1q8wmm01lxvtvm2i7x8w8i",
+    "requestId": "eval-42-error-3-126",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qx30007vtvmiu44m6vg",
+    "slot": "green",
+    "role": "candidate",
+    "status": "failed",
+    "inferenceMs": null,
+    "gatewayMs": 8.823957999999038,
+    "features": {
+      "petal_width": 0.2,
+      "sepal_width": 3.5,
+      "petal_length": 1.4,
+      "sepal_length": 5.1
+    },
+    "source": "user",
+    "prediction": null,
+    "probabilities": null,
+    "errorCode": "runtime_rejected",
+    "createdAt": "2026-11-29T10:59:38.926Z"
+  },
+  {
+    "id": "cmx1q8wmq01lyvtvmope583ze",
+    "requestId": "eval-42-error-3-128",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.017,
+    "gatewayMs": 11.973082999998951,
+    "features": {
+      "petal_width": 2.5,
+      "sepal_width": 3.3,
+      "petal_length": 6,
+      "sepal_length": 6.3
+    },
+    "source": "user",
+    "prediction": "virginica",
+    "probabilities": {
+      "setosa": 0.0004353727716446861,
+      "virginica": 0.9771314958390596,
+      "versicolor": 0.02243313138929571
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.930Z"
+  },
+  {
+    "id": "cmx1q8wmq01m0vtvml8i3ocin",
+    "requestId": "eval-42-error-3-127",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.014,
+    "gatewayMs": 12.484000000000378,
+    "features": {
+      "petal_width": 1.4,
+      "sepal_width": 3.2,
+      "petal_length": 4.7,
+      "sepal_length": 7
+    },
+    "source": "user",
+    "prediction": "versicolor",
+    "probabilities": {
+      "setosa": 0.019418736575024888,
+      "virginica": 0.3069251333885653,
+      "versicolor": 0.6736561300364098
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.930Z"
+  },
+  {
+    "id": "cmx1q8wmq01lzvtvmqyaia9oh",
+    "requestId": "eval-42-error-3-125",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.007,
+    "gatewayMs": 12.657999999999447,
+    "features": {
+      "petal_width": 2.5,
+      "sepal_width": 3.3,
+      "petal_length": 6,
+      "sepal_length": 6.3
+    },
+    "source": "user",
+    "prediction": "virginica",
+    "probabilities": {
+      "setosa": 0.0004353727716446861,
+      "virginica": 0.9771314958390596,
+      "versicolor": 0.02243313138929571
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.930Z"
+  },
+  {
+    "id": "cmx1q8wmt01m1vtvmpe3g9pf8",
+    "requestId": "eval-42-error-3-126",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.013,
+    "gatewayMs": 15.334082999999737,
+    "features": {
+      "petal_width": 0.2,
+      "sepal_width": 3.5,
+      "petal_length": 1.4,
+      "sepal_length": 5.1
+    },
+    "source": "user",
+    "prediction": "setosa",
+    "probabilities": {
+      "setosa": 0.9680978063234739,
+      "virginica": 0.00001661013826402268,
+      "versicolor": 0.03188558353826214
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.933Z"
+  },
+  {
+    "id": "cmx1q8wnc01m2vtvmc5kz1tqv",
+    "requestId": "eval-42-error-3-132",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.015,
+    "gatewayMs": 6.8408330000002024,
+    "features": {
+      "petal_width": 0.2,
+      "sepal_width": 3.5,
+      "petal_length": 1.4,
+      "sepal_length": 5.1
+    },
+    "source": "user",
+    "prediction": "setosa",
+    "probabilities": {
+      "setosa": 0.9680978063234739,
+      "virginica": 0.00001661013826402268,
+      "versicolor": 0.03188558353826214
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.952Z"
+  },
+  {
+    "id": "cmx1q8wnc01m3vtvmiwo4pc1y",
+    "requestId": "eval-42-error-3-129",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.011,
+    "gatewayMs": 7.470208000000639,
+    "features": {
+      "petal_width": 0.2,
+      "sepal_width": 3.5,
+      "petal_length": 1.4,
+      "sepal_length": 5.1
+    },
+    "source": "user",
+    "prediction": "setosa",
+    "probabilities": {
+      "setosa": 0.9680978063234739,
+      "virginica": 0.00001661013826402268,
+      "versicolor": 0.03188558353826214
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.952Z"
+  },
+  {
+    "id": "cmx1q8wnc01m4vtvmrip3gkcj",
+    "requestId": "eval-42-error-3-131",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.011,
+    "gatewayMs": 7.38983300000109,
+    "features": {
+      "petal_width": 2.5,
+      "sepal_width": 3.3,
+      "petal_length": 6,
+      "sepal_length": 6.3
+    },
+    "source": "user",
+    "prediction": "virginica",
+    "probabilities": {
+      "setosa": 0.0004353727716446861,
+      "virginica": 0.9771314958390596,
+      "versicolor": 0.02243313138929571
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.952Z"
+  },
+  {
+    "id": "cmx1q8wnd01m5vtvmndx00pw9",
+    "requestId": "eval-42-error-3-130",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.015,
+    "gatewayMs": 8.13366699999824,
+    "features": {
+      "petal_width": 1.4,
+      "sepal_width": 3.2,
+      "petal_length": 4.7,
+      "sepal_length": 7
+    },
+    "source": "user",
+    "prediction": "versicolor",
+    "probabilities": {
+      "setosa": 0.019418736575024888,
+      "virginica": 0.3069251333885653,
+      "versicolor": 0.6736561300364098
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.953Z"
+  },
+  {
+    "id": "cmx1q8wnz01m7vtvmtu3qld3r",
+    "requestId": "eval-42-error-3-134",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.014,
+    "gatewayMs": 9.559124999999767,
+    "features": {
+      "petal_width": 2.5,
+      "sepal_width": 3.3,
+      "petal_length": 6,
+      "sepal_length": 6.3
+    },
+    "source": "user",
+    "prediction": "virginica",
+    "probabilities": {
+      "setosa": 0.0004353727716446861,
+      "virginica": 0.9771314958390596,
+      "versicolor": 0.02243313138929571
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.975Z"
+  },
+  {
+    "id": "cmx1q8wnz01m6vtvmj10pmh98",
+    "requestId": "eval-42-error-3-136",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qx30007vtvmiu44m6vg",
+    "slot": "green",
+    "role": "candidate",
+    "status": "failed",
+    "inferenceMs": null,
+    "gatewayMs": 8.504249999999956,
+    "features": {
+      "petal_width": 1.4,
+      "sepal_width": 3.2,
+      "petal_length": 4.7,
+      "sepal_length": 7
+    },
+    "source": "user",
+    "prediction": null,
+    "probabilities": null,
+    "errorCode": "runtime_rejected",
+    "createdAt": "2026-11-29T10:59:38.975Z"
+  },
+  {
+    "id": "cmx1q8wo101m8vtvm9n3xh20s",
+    "requestId": "eval-42-error-3-133",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.011,
+    "gatewayMs": 11.656666000000769,
+    "features": {
+      "petal_width": 1.4,
+      "sepal_width": 3.2,
+      "petal_length": 4.7,
+      "sepal_length": 7
+    },
+    "source": "user",
+    "prediction": "versicolor",
+    "probabilities": {
+      "setosa": 0.019418736575024888,
+      "virginica": 0.3069251333885653,
+      "versicolor": 0.6736561300364098
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.977Z"
+  },
+  {
+    "id": "cmx1q8wo101m9vtvmns4bymo6",
+    "requestId": "eval-42-error-3-135",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.014,
+    "gatewayMs": 11.536041999999725,
+    "features": {
+      "petal_width": 0.2,
+      "sepal_width": 3.5,
+      "petal_length": 1.4,
+      "sepal_length": 5.1
+    },
+    "source": "user",
+    "prediction": "setosa",
+    "probabilities": {
+      "setosa": 0.9680978063234739,
+      "virginica": 0.00001661013826402268,
+      "versicolor": 0.03188558353826214
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.977Z"
+  },
+  {
+    "id": "cmx1q8wo501mavtvmwd5ldxga",
+    "requestId": "eval-42-error-3-136",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.013,
+    "gatewayMs": 15.045208000001367,
+    "features": {
+      "petal_width": 1.4,
+      "sepal_width": 3.2,
+      "petal_length": 4.7,
+      "sepal_length": 7
+    },
+    "source": "user",
+    "prediction": "versicolor",
+    "probabilities": {
+      "setosa": 0.019418736575024888,
+      "virginica": 0.3069251333885653,
+      "versicolor": 0.6736561300364098
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:38.981Z"
+  },
+  {
+    "id": "cmx1q8won01mbvtvml3d5590q",
+    "requestId": "eval-42-error-3-138",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qx30007vtvmiu44m6vg",
+    "slot": "green",
+    "role": "candidate",
+    "status": "failed",
+    "inferenceMs": null,
+    "gatewayMs": 9.27416599999924,
+    "features": {
+      "petal_width": 0.2,
+      "sepal_width": 3.5,
+      "petal_length": 1.4,
+      "sepal_length": 5.1
+    },
+    "source": "user",
+    "prediction": null,
+    "probabilities": null,
+    "errorCode": "runtime_rejected",
+    "createdAt": "2026-11-29T10:59:38.999Z"
+  },
+  {
+    "id": "cmx1q8wor01mcvtvm1mul5nws",
+    "requestId": "eval-42-error-3-140",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.018,
+    "gatewayMs": 9.885000000000218,
+    "features": {
+      "petal_width": 2.5,
+      "sepal_width": 3.3,
+      "petal_length": 6,
+      "sepal_length": 6.3
+    },
+    "source": "user",
+    "prediction": "virginica",
+    "probabilities": {
+      "setosa": 0.0004353727716446861,
+      "virginica": 0.9771314958390596,
+      "versicolor": 0.02243313138929571
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:39.003Z"
+  },
+  {
+    "id": "cmx1q8wor01mdvtvm4i8o63nl",
+    "requestId": "eval-42-error-3-139",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.007,
+    "gatewayMs": 13.434290999999575,
+    "features": {
+      "petal_width": 1.4,
+      "sepal_width": 3.2,
+      "petal_length": 4.7,
+      "sepal_length": 7
+    },
+    "source": "user",
+    "prediction": "versicolor",
+    "probabilities": {
+      "setosa": 0.019418736575024888,
+      "virginica": 0.3069251333885653,
+      "versicolor": 0.6736561300364098
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:39.003Z"
+  },
+  {
+    "id": "cmx1q8wor01mevtvm2r14il9m",
+    "requestId": "eval-42-error-3-137",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.015,
+    "gatewayMs": 13.993999999998778,
+    "features": {
+      "petal_width": 2.5,
+      "sepal_width": 3.3,
+      "petal_length": 6,
+      "sepal_length": 6.3
+    },
+    "source": "user",
+    "prediction": "virginica",
+    "probabilities": {
+      "setosa": 0.0004353727716446861,
+      "virginica": 0.9771314958390596,
+      "versicolor": 0.02243313138929571
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:39.003Z"
+  },
+  {
+    "id": "cmx1q8wou01mfvtvm9blacf96",
+    "requestId": "eval-42-error-3-138",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.014,
+    "gatewayMs": 16.62841599999956,
+    "features": {
+      "petal_width": 0.2,
+      "sepal_width": 3.5,
+      "petal_length": 1.4,
+      "sepal_length": 5.1
+    },
+    "source": "user",
+    "prediction": "setosa",
+    "probabilities": {
+      "setosa": 0.9680978063234739,
+      "virginica": 0.00001661013826402268,
+      "versicolor": 0.03188558353826214
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:39.006Z"
+  },
+  {
+    "id": "cmx1q8wpf01mgvtvmzhj71cip",
+    "requestId": "eval-42-error-3-141",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.015,
+    "gatewayMs": 9.996541999998954,
+    "features": {
+      "petal_width": 0.2,
+      "sepal_width": 3.5,
+      "petal_length": 1.4,
+      "sepal_length": 5.1
+    },
+    "source": "user",
+    "prediction": "setosa",
+    "probabilities": {
+      "setosa": 0.9680978063234739,
+      "virginica": 0.00001661013826402268,
+      "versicolor": 0.03188558353826214
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:39.027Z"
+  },
+  {
+    "id": "cmx1q8wpf01mhvtvm34pys2ce",
+    "requestId": "eval-42-error-3-143",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.011,
+    "gatewayMs": 9.926875000001019,
+    "features": {
+      "petal_width": 2.5,
+      "sepal_width": 3.3,
+      "petal_length": 6,
+      "sepal_length": 6.3
+    },
+    "source": "user",
+    "prediction": "virginica",
+    "probabilities": {
+      "setosa": 0.0004353727716446861,
+      "virginica": 0.9771314958390596,
+      "versicolor": 0.02243313138929571
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:39.027Z"
+  },
+  {
+    "id": "cmx1q8wph01mivtvmqxepexxc",
+    "requestId": "eval-42-error-3-144",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qx30007vtvmiu44m6vg",
+    "slot": "green",
+    "role": "candidate",
+    "status": "failed",
+    "inferenceMs": null,
+    "gatewayMs": 10.370333000000755,
+    "features": {
+      "petal_width": 0.2,
+      "sepal_width": 3.5,
+      "petal_length": 1.4,
+      "sepal_length": 5.1
+    },
+    "source": "user",
+    "prediction": null,
+    "probabilities": null,
+    "errorCode": "runtime_rejected",
+    "createdAt": "2026-11-29T10:59:39.029Z"
+  },
+  {
+    "id": "cmx1q8wpi01mjvtvm4d7v3sy3",
+    "requestId": "eval-42-error-3-142",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.015,
+    "gatewayMs": 12.232208999999784,
+    "features": {
+      "petal_width": 1.4,
+      "sepal_width": 3.2,
+      "petal_length": 4.7,
+      "sepal_length": 7
+    },
+    "source": "user",
+    "prediction": "versicolor",
+    "probabilities": {
+      "setosa": 0.019418736575024888,
+      "virginica": 0.3069251333885653,
+      "versicolor": 0.6736561300364098
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:39.030Z"
+  },
+  {
+    "id": "cmx1q8wpo01mkvtvmablcdgdx",
+    "requestId": "eval-42-error-3-144",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.012,
+    "gatewayMs": 16.879792000001544,
+    "features": {
+      "petal_width": 0.2,
+      "sepal_width": 3.5,
+      "petal_length": 1.4,
+      "sepal_length": 5.1
+    },
+    "source": "user",
+    "prediction": "setosa",
+    "probabilities": {
+      "setosa": 0.9680978063234739,
+      "virginica": 0.00001661013826402268,
+      "versicolor": 0.03188558353826214
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:39.036Z"
+  },
+  {
+    "id": "cmx1q8wq101mlvtvmvr6i7iwx",
+    "requestId": "eval-42-error-3-146",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qx30007vtvmiu44m6vg",
+    "slot": "green",
+    "role": "candidate",
+    "status": "failed",
+    "inferenceMs": null,
+    "gatewayMs": 7.616208999999799,
+    "features": {
+      "petal_width": 2.5,
+      "sepal_width": 3.3,
+      "petal_length": 6,
+      "sepal_length": 6.3
+    },
+    "source": "user",
+    "prediction": null,
+    "probabilities": null,
+    "errorCode": "runtime_rejected",
+    "createdAt": "2026-11-29T10:59:39.049Z"
+  },
+  {
+    "id": "cmx1q8wq401mmvtvmh0nva6dc",
+    "requestId": "eval-42-error-3-147",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.014,
+    "gatewayMs": 9.752457999999024,
+    "features": {
+      "petal_width": 0.2,
+      "sepal_width": 3.5,
+      "petal_length": 1.4,
+      "sepal_length": 5.1
+    },
+    "source": "user",
+    "prediction": "setosa",
+    "probabilities": {
+      "setosa": 0.9680978063234739,
+      "virginica": 0.00001661013826402268,
+      "versicolor": 0.03188558353826214
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:39.052Z"
+  },
+  {
+    "id": "cmx1q8wq401mnvtvmbc1efu68",
+    "requestId": "eval-42-error-3-145",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.01,
+    "gatewayMs": 10.626584000001458,
+    "features": {
+      "petal_width": 1.4,
+      "sepal_width": 3.2,
+      "petal_length": 4.7,
+      "sepal_length": 7
+    },
+    "source": "user",
+    "prediction": "versicolor",
+    "probabilities": {
+      "setosa": 0.019418736575024888,
+      "virginica": 0.3069251333885653,
+      "versicolor": 0.6736561300364098
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:39.052Z"
+  },
+  {
+    "id": "cmx1q8wqb01movtvmjy3je8jx",
+    "requestId": "eval-42-error-3-148",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.013,
+    "gatewayMs": 10.664749999999913,
+    "features": {
+      "petal_width": 1.4,
+      "sepal_width": 3.2,
+      "petal_length": 4.7,
+      "sepal_length": 7
+    },
+    "source": "user",
+    "prediction": "versicolor",
+    "probabilities": {
+      "setosa": 0.019418736575024888,
+      "virginica": 0.3069251333885653,
+      "versicolor": 0.6736561300364098
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:39.059Z"
+  },
+  {
+    "id": "cmx1q8wqb01mpvtvmmfjyxlqd",
+    "requestId": "eval-42-error-3-146",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.012,
+    "gatewayMs": 18.143041999999696,
+    "features": {
+      "petal_width": 2.5,
+      "sepal_width": 3.3,
+      "petal_length": 6,
+      "sepal_length": 6.3
+    },
+    "source": "user",
+    "prediction": "virginica",
+    "probabilities": {
+      "setosa": 0.0004353727716446861,
+      "virginica": 0.9771314958390596,
+      "versicolor": 0.02243313138929571
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:39.059Z"
+  },
+  {
+    "id": "cmx1q8wqo01mqvtvm9644nggh",
+    "requestId": "eval-42-error-3-150",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.011,
+    "gatewayMs": 7.8140829999993,
+    "features": {
+      "petal_width": 0.2,
+      "sepal_width": 3.5,
+      "petal_length": 1.4,
+      "sepal_length": 5.1
+    },
+    "source": "user",
+    "prediction": "setosa",
+    "probabilities": {
+      "setosa": 0.9680978063234739,
+      "virginica": 0.00001661013826402268,
+      "versicolor": 0.03188558353826214
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:39.072Z"
+  },
+  {
+    "id": "cmx1q8wqo01mrvtvmisnfgzne",
+    "requestId": "eval-42-error-3-149",
+    "familyId": "cmx1q8qw20000vtvm32du3x35",
+    "deploymentId": "cmx1q8w1z01hnvtvmupmy3k9y",
+    "versionId": "cmx1q8qwa0001vtvmo2nwjs70",
+    "slot": "blue",
+    "role": "stable",
+    "status": "success",
+    "inferenceMs": 0.014,
+    "gatewayMs": 8.176042000000962,
+    "features": {
+      "petal_width": 2.5,
+      "sepal_width": 3.3,
+      "petal_length": 6,
+      "sepal_length": 6.3
+    },
+    "source": "user",
+    "prediction": "virginica",
+    "probabilities": {
+      "setosa": 0.0004353727716446861,
+      "virginica": 0.9771314958390596,
+      "versicolor": 0.02243313138929571
+    },
+    "errorCode": null,
+    "createdAt": "2026-11-29T10:59:39.072Z"
+  }
+]

@@ -1,0 +1,11 @@
+{"event":"monitor_sample","at":"2026-11-29T10:47:29.375Z","requests":1019,"alerts":2,"runtimes":[{"slot":"blue","healthy":true},{"slot":"green","healthy":true}]}
+{"event":"monitor_sample","at":"2026-11-29T10:47:59.509Z","requests":6523,"alerts":2,"runtimes":[{"slot":"blue","healthy":true},{"slot":"green","healthy":true}]}
+{"event":"monitor_sample","at":"2026-11-29T10:48:29.529Z","requests":12052,"alerts":2,"runtimes":[{"slot":"blue","healthy":true},{"slot":"green","healthy":true}]}
+{"event":"monitor_sample","at":"2026-11-29T10:48:59.548Z","requests":17515,"alerts":2,"runtimes":[{"slot":"blue","healthy":true},{"slot":"green","healthy":true}]}
+{"event":"monitor_sample","at":"2026-11-29T10:49:29.574Z","requests":22944,"alerts":2,"runtimes":[{"slot":"blue","healthy":true},{"slot":"green","healthy":true}]}
+{"event":"monitor_sample","at":"2026-11-29T10:49:59.604Z","requests":28344,"alerts":2,"runtimes":[{"slot":"blue","healthy":true},{"slot":"green","healthy":true}]}
+{"event":"monitor_sample","at":"2026-11-29T10:50:29.633Z","requests":31397,"alerts":5,"runtimes":[{"slot":"blue","healthy":true},{"slot":"green","healthy":true}]}
+{"event":"monitor_sample","at":"2026-11-29T10:50:59.679Z","requests":32878,"alerts":5,"runtimes":[{"slot":"blue","healthy":true},{"slot":"green","healthy":true}]}
+{"event":"monitor_sample","at":"2026-11-29T10:51:29.734Z","requests":34505,"alerts":5,"runtimes":[{"slot":"blue","healthy":true},{"slot":"green","healthy":true}]}
+{"event":"monitor_sample","at":"2026-11-29T10:51:59.792Z","requests":36096,"alerts":5,"runtimes":[{"slot":"blue","healthy":true},{"slot":"green","healthy":true}]}
+{"event":"monitor_sample","at":"2026-11-29T10:52:29.844Z","requests":36489,"alerts":5,"runtimes":[{"slot":"blue","healthy":true},{"slot":"green","healthy":true}]}

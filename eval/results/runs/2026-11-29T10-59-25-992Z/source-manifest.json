@@ -1,0 +1,16 @@
+{
+  "eval/run.mjs": "e2ec475feac67e088da584eb59e3aa86709a501a24b164a4c17cec6ef90b9cfa",
+  "eval/suite.mts": "65883917c1d4a10b7629ff771eb12e28bc754c89ab9066c181048c709e51e3cb",
+  "eval/fault_runtime.py": "b453118b4894b21b2dbb1548f1e4929abb6015c56cf4ad1e775d2027ee49b13b",
+  "eval/compose.yaml": "fef52dfa385a1b26be4f052a3b02d381a74fb82c2840c6108cfd3746a286cda2",
+  "eval/verify.mjs": "a92db837a0e2b3008ef40d8024325445740cdddb6de82bd4fdd8e2807598b9f0",
+  "src/lib/inference.ts": "e93bf984e17661ae276dddb71fedaf4d49b73ba55a3c97303ff72115a7d7b291",
+  "src/lib/deployments.ts": "6e0a8c9635a5f674f0660a640800d0638838fcb95c6d16263cb70752bd285813",
+  "src/lib/metrics.ts": "82720619d1dc78e451430f2ac779cd892044617df370fd4f617b8c42dc4b444d",
+  "src/lib/artifact-storage.ts": "31a99fba031fb1fa682e75e00a8bf491e4f8814a6498cc4b1a2292cbd2b3ccf2",
+  "src/lib/automatic-rollback.ts": "044d20fa6ad8b73f8e9476a32002e1eb484c5af29bb29fe29ee4be037bc7d9a2",
+  "tests/automatic-rollback.test.mts": "ad59a693c840145fc0205a3ff5cb7bad099668375ffb0312eea30ce1c4b386fd",
+  "scripts/monitor-worker.mts": "8417a2901c7f33faf554e981cd6abbac441b95c18f7501aa9218be447b19a037",
+  "package-lock.json": "cf2e7054463214be8cc64e8bc830482054b1aaed1a29a2ae127909d06115c7f7",
+  "inference/requirements.txt": "fb20498b016019b8c54a32a38ea584e86b965e04a114daa662507dca753074cd"
+}

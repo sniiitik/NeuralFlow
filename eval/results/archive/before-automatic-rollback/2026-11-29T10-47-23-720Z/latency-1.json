@@ -1,0 +1,27 @@
+{
+  "trial": 2,
+  "deploymentId": "cmx1pxfj60r4q12vmfs7ha4gd",
+  "firstBadResponseUnixMs": 1795949444117.22,
+  "rollbackObservedUnixMs": null,
+  "rollbackMs": null,
+  "observationMs": 32600.780029296875,
+  "requestCount": 1689,
+  "failedRequestsInObservedWindow": 0,
+  "failedCandidateAttempts": 0,
+  "fallbackResponses": 0,
+  "badRuntimeResponses": 178,
+  "finalRoute": {
+    "route": {
+      "familyId": "cmx1pt7qc000012vmjjzcgyy3",
+      "activeVersionId": "cmx1pt7qk000112vmzz2mqti1",
+      "candidateVersionId": "cmx1pt7rm000a12vmgkpqa8ob",
+      "candidateDeploymentId": "cmx1pxfj60r4q12vmfs7ha4gd",
+      "trafficPercent": 10,
+      "revision": 14,
+      "updatedAt": "2026-11-29T10:50:43.602Z",
+      "activeSlot": "blue",
+      "candidateSlot": "green"
+    }
+  },
+  "automaticRollbackCompleted": false
+}

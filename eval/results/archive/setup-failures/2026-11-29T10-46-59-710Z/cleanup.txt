@@ -1,0 +1,5 @@
+{
+  "status": 0,
+  "stdout": "",
+  "stderr": " Container neuralflow-eval-33563-postgres-1 Stopping \n Container neuralflow-eval-33563-blue-1 Stopping \n Container neuralflow-eval-33563-green-1 Stopping \n Container neuralflow-eval-33563-postgres-1 Stopped \n Container neuralflow-eval-33563-postgres-1 Removing \n Container neuralflow-eval-33563-postgres-1 Removed \n Container neuralflow-eval-33563-green-1 Stopped \n Container neuralflow-eval-33563-green-1 Removing \n Container neuralflow-eval-33563-green-1 Removed \n Container neuralflow-eval-33563-blue-1 Stopped \n Container neuralflow-eval-33563-blue-1 Removing \n Container neuralflow-eval-33563-blue-1 Removed \n Network neuralflow-eval-33563_default Removing \n Network neuralflow-eval-33563_default Removed \n"
+}

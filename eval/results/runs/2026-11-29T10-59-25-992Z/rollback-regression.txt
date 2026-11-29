@@ -1,0 +1,50 @@
+TAP version 13
+# (node:37440) DeprecationWarning: Calling client.query() when the client is already executing a query is deprecated and will be removed in pg@9.0. Use async/await or an external async flow control mechanism instead.
+# (Use `node --trace-deprecation ...` to show where the warning was created)
+# Subtest: automatic rollback policy and transactional safety with real PostgreSQL/runtimes
+    # Subtest: minimum candidate sample; fallback failures count; concurrent workers create one rollback
+    ok 1 - minimum candidate sample; fallback failures count; concurrent workers create one rollback
+      ---
+      duration_ms: 171.125375
+      type: 'test'
+      ...
+    # Subtest: previous rollout, expired samples, stable and shadow failures do not poison a healthy canary
+    ok 2 - previous rollout, expired samples, stable and shadow failures do not poison a healthy canary
+      ---
+      duration_ms: 120.091083
+      type: 'test'
+      ...
+    # Subtest: stale samples cannot undo traffic changes or promotions
+    ok 3 - stale samples cannot undo traffic changes or promotions
+      ---
+      duration_ms: 104.647166
+      type: 'test'
+      ...
+    # Subtest: exact error-rate boundary is tolerated; paused canaries are not rolled back
+    ok 4 - exact error-rate boundary is tolerated; paused canaries are not rolled back
+      ---
+      duration_ms: 108.750625
+      type: 'test'
+      ...
+# {"event":"automatic_rollback_failed","deploymentId":"cmx1q8qp900djw0vmh6njyqh3","error":"Inference runtime is unavailable."}
+    # Subtest: failed stable readiness preserves route; next poll retries; shadow is excluded
+    ok 5 - failed stable readiness preserves route; next poll retries; shadow is excluded
+      ---
+      duration_ms: 157.31625
+      type: 'test'
+      ...
+    1..5
+ok 1 - automatic rollback policy and transactional safety with real PostgreSQL/runtimes
+  ---
+  duration_ms: 780.634542
+  type: 'test'
+  ...
+1..1
+# tests 6
+# suites 0
+# pass 6
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1012.51025
